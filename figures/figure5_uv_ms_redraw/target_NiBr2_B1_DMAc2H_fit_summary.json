@@ -1,0 +1,67 @@
+{
+  "formula": "C17H30Br2N3NiO2",
+  "assignment": "[NiBr2(B1)(DMAc)2H]+",
+  "theory_peaks": 33,
+  "samples": [
+    {
+      "sample": "NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv",
+      "monoisotopic_mz": 524.0058203184001,
+      "matched_peaks": 33,
+      "cosine": 0.6590729988363345,
+      "nrmse": 0.34682831750139703,
+      "weighted_abs_mass_error_Da": 0.0017407971891352692,
+      "max_obs_intensity": 44004.80078125,
+      "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_NiBr2glymeplusTHIQ_5ul_995ulDMA_200_plus_d_plot_data.csv"
+    },
+    {
+      "sample": "NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv",
+      "monoisotopic_mz": 524.0058203184001,
+      "matched_peaks": 33,
+      "cosine": 0.6585453558624673,
+      "nrmse": 0.3449817569677222,
+      "weighted_abs_mass_error_Da": 0.0015286799296718207,
+      "max_obs_intensity": 63911.7734375,
+      "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_NiBr2plusTHIQ_5ul_495ulDMA_200_plus_d_plot_data.csv"
+    },
+    {
+      "sample": "NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv",
+      "monoisotopic_mz": 524.0058203184001,
+      "matched_peaks": 33,
+      "cosine": 0.6576933238883337,
+      "nrmse": 0.3489870230762909,
+      "weighted_abs_mass_error_Da": 0.001976642095673105,
+      "max_obs_intensity": 56905.8359375,
+      "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_NiBr2glymeplusTHIQ_5ul_495ulDMA_200_plus_d_plot_data.csv"
+    },
+    {
+      "sample": "NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv",
+      "monoisotopic_mz": 524.0058203184001,
+      "matched_peaks": 33,
+      "cosine": 0.6576829546440153,
+      "nrmse": 0.3474522697861171,
+      "weighted_abs_mass_error_Da": 0.0019949125719422684,
+      "max_obs_intensity": 45667.86328125,
+      "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_NiBr2glymeplusTHIQ_5ul_495ulDMA_170_plus_d_plot_data.csv"
+    },
+    {
+      "sample": "NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv",
+      "monoisotopic_mz": 524.0058203184001,
+      "matched_peaks": 33,
+      "cosine": 0.6572968682176229,
+      "nrmse": 0.347189934357395,
+      "weighted_abs_mass_error_Da": 0.0014978394208884074,
+      "max_obs_intensity": 60911.0078125,
+      "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_NiBr2plusTHIQ_5ul_495ulDMA_170_plus_d_plot_data.csv"
+    },
+    {
+      "sample": "NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv",
+      "monoisotopic_mz": 524.0058203184001,
+      "matched_peaks": 33,
+      "cosine": 0.6568060973054506,
+      "nrmse": 0.3488524757008205,
+      "weighted_abs_mass_error_Da": 0.0017399736920563494,
+      "max_obs_intensity": 35634.72265625,
+      "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_NiBr2plusTHIQ_5ul_995ulDMA_200_plus_d_plot_data.csv"
+    }
+  ]
+}

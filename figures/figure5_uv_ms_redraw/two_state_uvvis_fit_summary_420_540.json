@@ -1,0 +1,28 @@
+{
+  "window_nm": [
+    420.0,
+    540.0
+  ],
+  "total_Ni_M": 0.025,
+  "path_length_cm": 0.1,
+  "Kd_M": 0.10063563133900516,
+  "B1_half_equiv_vs_Ni": 4.025425253560206,
+  "h_app": 1.3980870243101882,
+  "RMSE_absorbance": 0.012969338772474987,
+  "f_high_at_36eq": 0.9553427119227434,
+  "wavelength_nearest_440_nm": 440.0023499,
+  "epsilon_low_at_440nm_M-1cm-1": 0.0,
+  "epsilon_high_at_440nm_M-1cm-1": 214.30769215682128,
+  "pure_abs_low_at_440nm": 0.0,
+  "pure_abs_high_at_440nm": 0.5357692303920533,
+  "wavelength_nearest_445_nm": 444.9901428,
+  "epsilon_low_at_445nm_M-1cm-1": 0.0,
+  "epsilon_high_at_445nm_M-1cm-1": 219.69103718274079,
+  "pure_abs_low_at_445nm": 0.0,
+  "pure_abs_high_at_445nm": 0.5492275929568521,
+  "wavelength_nearest_450_nm": 450.0118103,
+  "epsilon_low_at_450nm_M-1cm-1": 0.0,
+  "epsilon_high_at_450nm_M-1cm-1": 213.45865076146794,
+  "pure_abs_low_at_450nm": 0.0,
+  "pure_abs_high_at_450nm": 0.5336466269036698
+}

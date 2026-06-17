@@ -1,0 +1,309 @@
+sample,is_blank,blank_used,candidate,formula,family,monoisotopic_mz,matched_peaks,scale,blank_scale,sample_to_blank_scale,cosine,nrmse,weighted_abs_mass_error_da
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,1,3.816,0.000,inf,0.5439,0.8392,0.01341
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,1,2.079,0.000,inf,0.2562,0.9666,0.05887
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,2,2.447,0.000,inf,0.2191,0.9757,0.05814
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,1,0.963,0.000,inf,0.1373,0.9905,0.01813
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,1,2.123,0.000,inf,0.1358,0.9907,0.07761
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,1,0.524,0.000,inf,0.0646,0.9979,0.06456
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,1,0.358,0.000,inf,0.0441,0.9990,0.07597
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,1,0.278,0.000,inf,0.0081,1.0000,0.02112
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,1,0.272,0.000,inf,0.0079,1.0000,0.00964
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,0,0.000,0.000,inf,0.0000,1.0000,
+DMA-170-(+).d.csv,True,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,0,0.000,0.000,inf,0.0000,1.0000,
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,8,1529.210,0.000,inf,0.9948,0.1015,0.01399
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,407.371,0.000,inf,0.8271,0.5621,0.05296
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,1088.996,0.000,inf,0.8199,0.5725,0.01124
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,381.469,0.000,inf,0.7409,0.6716,0.05328
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,4,9.827,0.000,inf,0.7215,0.6925,0.04676
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,668.795,0.000,inf,0.6706,0.7418,0.05518
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,8,362.951,0.000,inf,0.6697,0.7427,0.01698
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,8,335.960,0.000,inf,0.5404,0.8414,0.01851
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,8,634.339,0.000,inf,0.4968,0.8679,0.01224
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,371.399,0.000,inf,0.4871,0.8734,0.02364
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,224.943,0.000,inf,0.4471,0.8945,0.06255
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,208.578,0.000,inf,0.4427,0.8967,0.03761
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,223.858,0.000,inf,0.4413,0.8973,0.06147
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,2,219.613,0.000,inf,0.3117,0.9502,0.06760
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,7,263.025,0.000,inf,0.2059,0.9786,0.04223
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,2,1.420,0.000,inf,0.1147,0.9934,0.03451
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,6,41.696,0.000,inf,0.0850,0.9964,0.02123
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,6,40.022,0.000,inf,0.0818,0.9967,0.06092
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,9,1546.230,0.000,inf,0.0804,0.9968,0.06051
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,1,0.376,0.000,inf,0.0631,0.9980,0.07726
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,6,70.612,0.000,inf,0.0623,0.9981,0.04869
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,9,972.055,0.000,inf,0.0500,0.9988,0.06715
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,2,3.785,0.000,inf,0.0460,0.9989,0.07630
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,6,48.919,0.000,inf,0.0432,0.9991,0.06149
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,5,11.944,0.000,inf,0.0244,0.9997,0.03954
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,5,12.737,0.000,inf,0.0149,0.9999,0.04518
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,4,12.280,0.000,inf,0.0143,0.9999,0.04890
+MeCN-200-(+).d.csv,True,MeCN-200-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,0,0.000,0.000,inf,0.0000,1.0000,
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,10,2965.788,0.000,inf,0.9827,0.1854,0.00387
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,105701.314,2.079,50832.361,0.9692,0.2464,0.01547
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,106994.480,0.358,299070.792,0.9137,0.4065,0.02765
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,42556.203,0.000,inf,0.8609,0.5088,0.01297
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,36761.253,0.000,inf,0.8575,0.5145,0.01746
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,46520.497,2.123,21914.654,0.8494,0.5277,0.03309
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,52285.584,0.000,inf,0.8161,0.5779,0.00308
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,8,2357.083,0.000,inf,0.8096,0.5870,0.01296
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,9,66971.511,0.000,inf,0.7957,0.6057,0.04622
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,9,3821.465,0.272,14034.903,0.7907,0.6123,0.02166
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,9,18889.310,0.000,inf,0.7032,0.7110,0.02994
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,9,4843.637,0.278,17407.965,0.6833,0.7301,0.02550
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,44039.126,0.000,inf,0.6526,0.7577,0.01440
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,34594.088,0.963,35918.919,0.6173,0.7867,0.01323
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,9,15040.458,0.000,inf,0.5073,0.8618,0.03642
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,58559.520,0.000,inf,0.5009,0.8655,0.04470
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,23413.102,0.000,inf,0.4697,0.8829,0.01901
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,34560.022,2.447,14124.315,0.4667,0.8844,0.00961
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,20335.246,0.000,inf,0.4632,0.8863,0.01002
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,5,1073.031,0.000,inf,0.4366,0.8997,0.02885
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,44763.864,0.524,85378.315,0.4092,0.9124,0.02184
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,23775.272,0.000,inf,0.4081,0.9129,0.00683
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,21283.452,3.816,5577.895,0.3773,0.9261,0.01036
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,20728.958,0.000,inf,0.3709,0.9287,0.01815
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,20120.285,0.000,inf,0.3688,0.9295,0.01579
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,9,29067.678,0.000,inf,0.3436,0.9391,0.05809
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,2,145.677,0.000,inf,0.3117,0.9502,0.00601
+NiBr2+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,36009.908,0.000,inf,0.3077,0.9515,0.03288
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,9,2863.918,0.000,inf,0.9854,0.1702,0.00405
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,102301.705,2.079,49197.470,0.9680,0.2511,0.01518
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,105321.050,0.358,294393.223,0.9203,0.3913,0.02751
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,36940.826,0.000,inf,0.9182,0.3960,0.01771
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,42165.405,2.123,19863.078,0.8668,0.4987,0.03242
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,40532.964,0.000,inf,0.8378,0.5460,0.01305
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,7,2273.318,0.000,inf,0.8264,0.5630,0.01332
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,47894.802,0.000,inf,0.8111,0.5849,0.00308
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,9,4089.247,0.272,15018.371,0.7936,0.6084,0.02162
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,9,71385.957,0.000,inf,0.7918,0.6107,0.04636
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,9,19907.433,0.000,inf,0.7059,0.7083,0.02994
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,41480.386,0.000,inf,0.6831,0.7303,0.01450
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,9,4877.223,0.278,17528.669,0.6517,0.7585,0.02416
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,31800.487,0.963,33018.333,0.5957,0.8032,0.01332
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,58838.074,0.000,inf,0.5149,0.8573,0.04517
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,9,15804.888,0.000,inf,0.5069,0.8620,0.03647
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,19820.685,0.000,inf,0.4822,0.8760,0.01024
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,33283.234,2.447,13602.505,0.4654,0.8851,0.00927
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,21936.128,0.000,inf,0.4502,0.8929,0.01918
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,7,1089.253,0.000,inf,0.4449,0.8956,0.02988
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,43958.874,0.524,83842.955,0.4145,0.9100,0.02163
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,22187.128,0.000,inf,0.4120,0.9112,0.00676
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,19652.399,0.000,inf,0.4053,0.9142,0.01587
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,20154.268,0.000,inf,0.4025,0.9154,0.01805
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,3,187.121,0.000,inf,0.3722,0.9282,0.04963
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,19592.837,3.816,5134.824,0.3636,0.9316,0.02856
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,9,31043.021,0.000,inf,0.3425,0.9395,0.05847
+NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,35729.455,0.000,inf,0.3123,0.9500,0.03390
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,56208.184,2.079,27030.834,0.9800,0.1990,0.01595
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,32022.477,0.000,inf,0.9576,0.2882,0.01126
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,9,4983.423,0.272,18302.369,0.8976,0.4409,0.02676
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,55065.983,0.358,153920.343,0.8952,0.4458,0.02813
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,9,1766.526,0.000,inf,0.8807,0.4736,0.00869
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,8,1747.473,0.000,inf,0.8782,0.4783,0.00957
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,30568.753,2.123,14400.182,0.8514,0.5246,0.01764
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,9,7163.943,0.278,25747.109,0.8238,0.5669,0.04118
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,9,37987.018,0.000,inf,0.8054,0.5927,0.04952
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,29162.455,0.000,inf,0.7333,0.6799,0.01275
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,9,12200.319,0.000,inf,0.7268,0.6868,0.03553
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,30217.144,0.000,inf,0.7120,0.7022,0.00279
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,29234.360,0.000,inf,0.6872,0.7265,0.01357
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,9,11999.484,0.000,inf,0.6607,0.7506,0.05128
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,32113.944,0.000,inf,0.5230,0.8523,0.04607
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,20889.736,2.447,8537.414,0.5079,0.8614,0.01099
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,20081.955,0.963,20851.022,0.5063,0.8624,0.01400
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,16008.351,0.000,inf,0.4728,0.8812,0.00857
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,16841.458,0.000,inf,0.4702,0.8825,0.01104
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,16201.290,0.000,inf,0.4368,0.8995,0.01647
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,24238.927,0.524,46231.012,0.4212,0.9069,0.02234
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,7,863.436,0.000,inf,0.3955,0.9185,0.03209
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,15531.398,0.000,inf,0.3891,0.9212,0.00625
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,15476.547,0.000,inf,0.3874,0.9219,0.01938
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,9,17208.613,0.000,inf,0.3633,0.9317,0.06152
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,3,98.481,0.000,inf,0.3347,0.9423,0.02676
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,19584.092,0.000,inf,0.3185,0.9479,0.03475
+NiBr2+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,12919.121,3.816,3385.799,0.3184,0.9480,0.01051
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,8,3325.640,219.613,15.143,0.9834,0.1817,0.00390
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,8,2452.927,40.022,61.289,0.9655,0.2604,0.00875
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,9,2476.929,1.420,1744.393,0.9009,0.4339,0.00662
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,48273.282,381.469,126.546,0.8726,0.4885,0.03600
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,7,2778.472,3.785,734.013,0.8561,0.5169,0.01105
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,4844.922,12.737,380.376,0.8316,0.5554,0.02531
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,8,1313.348,1546.230,0.849,0.7486,0.6631,0.02556
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,13631.186,362.951,37.557,0.6652,0.7467,0.01226
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,3038.171,9.827,309.179,0.6154,0.7882,0.04428
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,4213.345,70.612,59.669,0.5355,0.8445,0.01279
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,28476.411,407.371,69.903,0.5159,0.8566,0.02503
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,10296.574,1529.210,6.733,0.4837,0.8752,0.00908
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,3,804.597,0.376,2139.702,0.4473,0.8944,0.01896
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,19916.334,224.943,88.539,0.3609,0.9326,0.03896
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,8,230.966,972.055,0.238,0.3529,0.9357,0.03021
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,6859.702,335.960,20.418,0.3328,0.9430,0.01701
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,7219.599,634.339,11.381,0.3285,0.9445,0.02629
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,13174.526,1088.996,12.098,0.3226,0.9465,0.00482
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,1,108.251,0.000,inf,0.3086,0.9512,0.00044
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,15473.243,668.795,23.136,0.2940,0.9558,0.02083
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,7,481.595,41.696,11.550,0.2810,0.9597,0.01887
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,2091.156,263.025,7.950,0.2788,0.9603,0.01124
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,1537.320,12.280,125.187,0.2716,0.9624,0.03013
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,10844.611,208.578,51.993,0.2648,0.9643,0.01007
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,9,626.072,11.944,52.419,0.2464,0.9692,0.00749
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,1858.193,48.919,37.985,0.2435,0.9699,0.01956
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,11355.309,223.858,50.725,0.2139,0.9769,0.03735
+NiBr2+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,7290.842,371.399,19.631,0.1748,0.9846,0.00908
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,323.793,2.079,155.714,0.9326,0.3609,0.03743
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,8,2451.014,2.123,1154.612,0.9277,0.3732,0.00720
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,2529.375,0.000,inf,0.9188,0.3947,0.01140
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,3,14.223,0.000,inf,0.7635,0.6458,0.05527
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,8,2655.242,0.000,inf,0.6926,0.7213,0.06453
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,222.596,0.358,622.199,0.6705,0.7419,0.04827
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,3,9.578,0.000,inf,0.4930,0.8700,0.07193
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,1274.020,0.000,inf,0.4820,0.8762,0.01094
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,3,6.792,0.000,inf,0.4655,0.8850,0.06093
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,1275.952,0.000,inf,0.4634,0.8861,0.01578
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,1272.679,0.000,inf,0.4627,0.8865,0.02125
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,8,164.019,0.000,inf,0.4588,0.8885,0.06046
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,156.298,0.000,inf,0.4484,0.8938,0.05350
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,119.231,2.447,48.728,0.3841,0.9233,0.03254
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,125.189,0.524,238.773,0.3581,0.9337,0.05024
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,9,1570.710,0.278,5645.111,0.3473,0.9378,0.06071
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,888.646,0.000,inf,0.3231,0.9464,0.02153
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,883.188,0.000,inf,0.3208,0.9471,0.01134
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,8,791.545,0.000,inf,0.2202,0.9754,0.05965
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,8,820.934,0.000,inf,0.2156,0.9765,0.04876
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,390.925,0.000,inf,0.1437,0.9896,0.02187
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,388.644,0.000,inf,0.1428,0.9898,0.01225
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,360.118,0.000,inf,0.1336,0.9910,0.01983
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,3,1.766,0.000,inf,0.1210,0.9927,0.04194
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,8,270.670,0.000,inf,0.0788,0.9969,0.01733
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,8,150.951,0.963,156.732,0.0689,0.9976,0.02729
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,8,108.070,3.816,28.323,0.0469,0.9989,0.01491
+NiBr2glyme+THIQ-100ul-100ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,9,95.158,0.272,349.484,0.0385,0.9993,0.03760
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,8,1709.016,0.000,inf,0.9800,0.1990,0.00384
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,65876.605,2.079,31680.433,0.9761,0.2171,0.01509
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,65730.178,0.358,183728.885,0.9056,0.4241,0.02751
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,21876.885,0.000,inf,0.8634,0.5046,0.01183
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,21939.481,2.123,10335.146,0.8605,0.5095,0.03306
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,26538.279,0.000,inf,0.8335,0.5525,0.00379
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,6,1381.776,0.000,inf,0.8130,0.5823,0.01431
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,9,50939.792,0.000,inf,0.7939,0.6080,0.04589
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,9,2969.908,0.272,10907.431,0.7929,0.6093,0.02311
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,19287.566,0.000,inf,0.7407,0.6718,0.01805
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,9,14347.898,0.000,inf,0.7079,0.7063,0.03004
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,22490.587,0.000,inf,0.6906,0.7232,0.01530
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,17755.535,0.963,18435.508,0.6203,0.7844,0.01232
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,9,3198.284,0.278,11494.589,0.6115,0.7912,0.02508
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,37788.225,0.000,inf,0.5210,0.8536,0.04766
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,9,11188.879,0.000,inf,0.4983,0.8670,0.03609
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,10456.742,0.000,inf,0.4877,0.8730,0.00958
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,12233.575,0.000,inf,0.4783,0.8782,0.01795
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,21862.274,2.447,8934.880,0.4623,0.8867,0.00911
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,12391.354,0.000,inf,0.4295,0.9030,0.00780
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,28055.804,0.524,53510.958,0.4144,0.9101,0.02165
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,10633.746,0.000,inf,0.4021,0.9156,0.01889
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,5,629.852,0.000,inf,0.4015,0.9159,0.02681
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,9930.189,0.000,inf,0.3913,0.9203,0.01558
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,11055.329,3.816,2897.343,0.3839,0.9234,0.00868
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,9,22211.605,0.000,inf,0.3444,0.9388,0.05761
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,2,78.854,0.000,inf,0.3142,0.9494,0.00813
+NiBr2glyme+THIQ-5ul-495ulDMA-170-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,22452.869,0.000,inf,0.3095,0.9509,0.04049
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,8,2075.142,0.000,inf,0.9853,0.1710,0.00373
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,72344.717,2.079,34790.985,0.9694,0.2453,0.01471
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,23586.636,0.000,inf,0.9502,0.3117,0.01737
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,73707.329,0.358,206026.604,0.9161,0.4011,0.02718
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,24338.931,2.123,11465.468,0.8657,0.5005,0.03252
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,30271.776,0.000,inf,0.8244,0.5660,0.00349
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,7,1622.713,0.000,inf,0.7999,0.6001,0.01510
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,26445.664,0.000,inf,0.7944,0.6074,0.01321
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,9,64870.827,0.000,inf,0.7942,0.6077,0.04713
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,8,3366.769,0.272,12364.964,0.7609,0.6488,0.01943
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,26527.690,0.000,inf,0.7262,0.6875,0.01507
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,8,18072.908,0.000,inf,0.6976,0.7165,0.03094
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,8,3856.163,0.278,13858.996,0.5941,0.8044,0.02914
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,20066.185,0.963,20834.649,0.5869,0.8097,0.01271
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,41553.430,0.000,inf,0.5171,0.8559,0.04716
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,12712.406,0.000,inf,0.5024,0.8646,0.00943
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,9,14046.609,0.000,inf,0.4921,0.8706,0.04171
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,23538.806,2.447,9620.060,0.4630,0.8864,0.00863
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,14013.648,0.000,inf,0.4444,0.8958,0.01822
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,5,799.924,0.000,inf,0.4381,0.8989,0.03050
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,12890.683,0.000,inf,0.4377,0.8991,0.01873
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,12158.723,0.000,inf,0.4351,0.9004,0.01581
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,14136.916,0.000,inf,0.4228,0.9062,0.00757
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,31036.888,0.524,59196.794,0.4145,0.9100,0.02142
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,12284.094,3.816,3219.374,0.3556,0.9346,0.00872
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,9,28055.854,0.000,inf,0.3417,0.9398,0.05893
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,2,111.960,0.000,inf,0.3149,0.9491,0.00846
+NiBr2glyme+THIQ-5ul-495ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,24957.556,0.000,inf,0.3103,0.9506,0.03995
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,85830.977,2.079,41276.604,0.9703,0.2417,0.01541
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,10,3307.044,0.000,inf,0.9604,0.2786,0.00637
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,37347.858,0.000,inf,0.9212,0.3890,0.01684
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,87591.869,0.358,244836.645,0.9157,0.4018,0.02733
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,8,2925.393,0.000,inf,0.8842,0.4671,0.00871
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,9,4682.665,0.272,17197.790,0.8369,0.5474,0.02472
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,43805.680,2.123,20635.771,0.8309,0.5565,0.03266
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,49345.058,0.000,inf,0.8193,0.5734,0.00348
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,9,6756.115,0.278,24281.382,0.7988,0.6016,0.03869
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,9,59636.721,0.000,inf,0.7969,0.6041,0.04883
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,42832.794,0.000,inf,0.7845,0.6202,0.01472
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,9,17435.356,0.000,inf,0.7220,0.6919,0.03428
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,43043.466,0.000,inf,0.6777,0.7353,0.01368
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,32879.780,0.963,34138.959,0.6021,0.7984,0.01331
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,9,14968.047,0.000,inf,0.5651,0.8250,0.04876
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,49791.999,0.000,inf,0.5218,0.8531,0.04530
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,8,1215.572,0.000,inf,0.5107,0.8598,0.03779
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,30454.787,2.447,12446.549,0.5031,0.8643,0.01042
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,20391.505,0.000,inf,0.4905,0.8714,0.01031
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,23021.978,0.000,inf,0.4623,0.8867,0.01947
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,23279.835,0.000,inf,0.4236,0.9059,0.00650
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,37371.629,0.524,71279.072,0.4211,0.9070,0.02171
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,5,246.262,0.000,inf,0.4054,0.9141,0.05109
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,20855.899,0.000,inf,0.3872,0.9220,0.01756
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,19863.314,0.000,inf,0.3869,0.9221,0.01547
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,20676.497,3.816,5418.826,0.3755,0.9268,0.01067
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,9,26209.182,0.000,inf,0.3484,0.9373,0.06054
+NiBr2glyme+THIQ-5ul-995ulDMA-200-(+).d.csv,False,DMA-170-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,30505.427,0.000,inf,0.3191,0.9477,0.03407
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H20N2)+H]+ target neutral adduct,C18H21Br2N2Ni,protonated dibromide neutral,480.94204,8,2936.865,219.613,13.373,0.9759,0.2180,0.00298
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)]+ target Br-loss,C18H20BrN2Ni,Br-loss cation H-series,401.01587,8,2095.655,40.022,52.362,0.9742,0.2256,0.00751
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H22N2)+H]+ saturated neutral adduct,C18H23Br2N2Ni,protonated dibromide neutral,482.95770,7,2511.906,3.785,663.591,0.8732,0.4873,0.01257
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+glyme]+,C22H33BrN2NiO2,Br-loss cation H-series + glyme,494.10748,9,40557.069,381.469,106.318,0.8721,0.4893,0.03607
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)]+,C18H18BrN2Ni,Br-loss cation H-series,399.00021,8,1948.540,1.420,1372.272,0.8598,0.5106,0.00864
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+MeCN]+ target Br-loss,C20H23BrN3Ni,Br-loss cation H-series + MeCN,442.04243,9,4682.729,12.737,367.642,0.8377,0.5461,0.02526
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+glyme]+,C22H29BrN2NiO2,Br-loss cation H-series + glyme,490.07616,9,12229.573,362.951,33.695,0.7092,0.7050,0.01170
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+MeCN]+,C20H21BrN3Ni,Br-loss cation H-series + MeCN,440.02677,9,2999.705,9.827,305.264,0.6316,0.7753,0.04500
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2]+ saturated Br-loss,C18H22BrN2Ni,Br-loss cation H-series,403.03153,7,1220.131,1546.230,0.789,0.5424,0.8401,0.02412
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+DMA]+,C22H27BrN3NiO,Br-loss cation H-series + DMA,486.06866,9,9918.350,1529.210,6.486,0.5388,0.8425,0.00964
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+glyme]+,C22H31BrN2NiO2,Br-loss cation H-series + glyme,492.09182,9,23806.943,407.371,58.440,0.5129,0.8584,0.02071
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2+MeCN]+ saturated Br-loss,C20H25BrN3Ni,Br-loss cation H-series + MeCN,444.05809,9,3968.259,70.612,56.198,0.5093,0.8606,0.01321
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H20N2)+Na]+ target neutral adduct,C18H20Br2N2NiNa,sodium dibromide neutral,502.92398,3,509.743,0.376,1355.583,0.3930,0.9195,0.01571
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H18N2)+glyme]+,C22H28BrN2NiO2,Br-loss cation H-series + glyme,489.06833,9,6349.660,335.960,18.900,0.3654,0.9309,0.01663
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2+glyme]+ saturated Br-loss,C22H32BrN2NiO2,Br-loss cation H-series + glyme,493.09965,9,16763.449,224.943,74.523,0.3614,0.9324,0.02425
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+DMA]+ target Br-loss,C22H29BrN3NiO,Br-loss cation H-series + DMA,488.08432,9,12624.217,1088.996,11.593,0.3603,0.9328,0.00426
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+DMA]+,C22H28BrN3NiO,Br-loss cation H-series + DMA,487.07649,9,6703.372,634.339,10.567,0.3542,0.9352,0.02610
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)2+DMA]+ saturated Br-loss,C22H31BrN3NiO,Br-loss cation H-series + DMA,490.09998,9,13869.179,668.795,20.738,0.3125,0.9499,0.04043
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr2(C18H22N2)+Na]+ saturated neutral adduct,C18H22Br2N2NiNa,sodium dibromide neutral,504.93964,1,47.403,0.000,inf,0.3086,0.9512,0.00534
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)+MeCN]+,C20H22BrN3Ni,Br-loss cation H-series + MeCN,441.03460,9,1517.932,12.280,123.608,0.2783,0.9605,0.03474
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)]+,C18H21BrN2Ni,Br-loss cation H-series,402.02370,7,423.310,41.696,10.152,0.2722,0.9622,0.01796
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(THIQ)(THIQ-2H)+glyme]+ target Br-loss,C22H30BrN2NiO2,Br-loss cation H-series + glyme,491.08399,9,9345.258,208.578,44.805,0.2694,0.9630,0.00948
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+MeCN]+,C20H26BrN3Ni,Br-loss cation H-series + MeCN,445.06592,9,1961.117,263.025,7.456,0.2611,0.9653,0.01235
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H19N2)]+,C18H19BrN2Ni,Br-loss cation H-series,400.00804,8,553.384,11.944,46.333,0.2572,0.9663,0.00783
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+MeCN]+,C20H24BrN3Ni,Br-loss cation H-series + MeCN,443.05026,9,1810.471,48.919,37.010,0.2396,0.9709,0.01932
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)+DMA]+,C22H32BrN3NiO,Br-loss cation H-series + DMA,491.10781,9,9738.950,223.858,43.505,0.2181,0.9759,0.02419
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H21N2)+DMA]+,C22H30BrN3NiO,Br-loss cation H-series + DMA,489.09215,9,6725.555,371.399,18.109,0.1892,0.9819,0.00941
+NiBr2glyme+THIQ-5ul-ACN495ul-200-(+).d.csv,False,MeCN-200-(+).d.csv,[NiBr(C18H23N2)]+,C18H23BrN2Ni,Br-loss cation H-series,404.03936,8,308.558,972.055,0.317,0.1807,0.9835,0.03166

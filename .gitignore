@@ -1,0 +1,45 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Python/Jupyter generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Manuscript/submission drafts should not be committed here
+*.doc
+*.docx
+*.docm
+*.dot
+*.dotx
+*.dotm
+
+# Raw browser exports and figure editing source files
+*.mhtml
+*.pptx
+
+# Third-party literature PDFs should not be committed
+data/uvvis_titration/*.pdf
+
+# Large raw instrument data should be deposited separately
+*.d/
+data/f_nmr_processed/dataset/
+
+# Local generated checks
+99_generated_checks/
+docx_render_check/
+docx_review_extract/
+manuscript_media_extract/

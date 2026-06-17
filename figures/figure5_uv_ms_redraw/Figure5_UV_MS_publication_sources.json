@@ -1,0 +1,42 @@
+{
+  "uv_zip": "C:\\Users\\yibinjiang\\Downloads\\UV.zip",
+  "outputs": [
+    "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\Figure5_UV_MS_publication.png",
+    "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\Figure5_UV_MS_publication.pdf",
+    "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\Figure5_UV_MS_publication.svg"
+  ],
+  "panels": {
+    "A": [
+      "UV/S100.xlsx",
+      "UV/S93.xlsx"
+    ],
+    "B": [
+      "UV/S93.xlsx"
+    ],
+    "C": [
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\stepwise_1to2_uvvis_speciation_395_800.csv",
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\stepwise_1to2_uvvis_endmember_spectra_395_800.csv",
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\stepwise_1to2_uvvis_fit_summary_395_800.json"
+    ],
+    "D": [
+      "UV/S96.xlsx"
+    ],
+    "E": [
+      "UV/S99.xlsx"
+    ],
+    "E_photo_strip": [
+      "UV.zip photo basename: 2.jpg",
+      "UV.zip photo basename: 6-440nm-1h.jpg",
+      "UV.zip photo basename: 8-440nm-1h-expose to air.jpg"
+    ],
+    "F": [
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_binned_major_fit_summary.json",
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_binned_major_NiBr2_THIQ_DMA200_plot_data.csv"
+    ]
+  },
+  "notes": [
+    "Visible-region UV-vis windows are used because several raw spectra saturate at absorbance 10 in the UV/near-UV.",
+    "Panel C uses an apparent stepwise 1:2 Ni/B1 fit over 395-800 nm; labels are stoichiometric fitting components and do not assign exact halide/solvent constitution.",
+    "MS isotope-fit panel uses the major binned isotope envelope for the repeatable [NiBr2(B1)(DMAc)2H]+ assignment; weak higher-mass theoretical peaks are not displayed because the local observed window contains unrelated background/adduct peaks."
+  ]
+}

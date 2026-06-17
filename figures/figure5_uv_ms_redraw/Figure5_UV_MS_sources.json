@@ -1,0 +1,41 @@
+{
+  "uv_zip": "C:\\Users\\yibinjiang\\Downloads\\UV.zip",
+  "uv_panels": {
+    "A": [
+      "UV/S100.xlsx",
+      "UV/S93.xlsx"
+    ],
+    "B": [
+      "UV/S93.xlsx"
+    ],
+    "C": [
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\UV-Visible titration experiments and equilibrium constants\\uvvis_ni_li_thiq_species_distribution_1to3.csv"
+    ],
+    "D": [
+      "UV/S96.xlsx"
+    ],
+    "E": [
+      "UV/S99.xlsx"
+    ],
+    "F": [
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\20260603\\MS_fit_results\\target_complex_fits.csv",
+      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\20260603\\MS_fit_results\\isotope_overlay_plots\\target_NiBr2_THIQ_THIQ_minus_2H_protonated_dibromide_DMA200_plot_data.csv"
+    ]
+  },
+  "ms_fit_row": {
+    "sample": "NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv",
+    "is_blank": "False",
+    "blank_used": "DMA-170-(+).d.csv",
+    "candidate": "[NiBr2(C18H20N2)+H]+ target neutral adduct",
+    "formula": "C18H21Br2N2Ni",
+    "family": "protonated dibromide neutral",
+    "monoisotopic_mz": "480.94204",
+    "matched_peaks": "9",
+    "scale": "2863.918",
+    "blank_scale": "0.000",
+    "sample_to_blank_scale": "inf",
+    "cosine": "0.9854",
+    "nrmse": "0.1702",
+    "weighted_abs_mass_error_da": "0.00405"
+  }
+}

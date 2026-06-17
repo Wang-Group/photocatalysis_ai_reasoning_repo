@@ -1,0 +1,61 @@
+Core dataset: 735 rows; Phase1 initial=308, Phase2 QD=182, Phase2 BO/later=245 (based on NO ranges in README).
+Phase1 initial: max P0=0.023, mean P0=0.000, P0>0 count=5/308, P0>=0.10 count=0.
+Phase2 BO/later: max P0=0.288, mean P0=0.082, P0>0 count=159/245, P0>=0.10 count=97.
+Phase2 QD: max P0=0.170, mean P0=0.021, P0>0 count=60/182, P0>=0.10 count=9.
+
+Top by photocatalyst (C)
+      n  mean   max  hits    p9
+C                              
+C3  322 0.064 0.288   168 0.236
+C2  121 0.022 0.150    35 0.279
+C4  109 0.006 0.075    20 0.177
+C1   28 0.001 0.030     1 0.102
+C0    3 0.000 0.000     0 0.000
+
+Top by HAT/additive (E)
+      n  mean   max  hits    p9
+E                              
+E4  365 0.057 0.288   169 0.187
+E3  156 0.015 0.150    34 0.270
+E2  118 0.009 0.124    20 0.147
+E1   77 0.000 0.030     1 0.093
+E0   19 0.000 0.000     0 0.120
+
+Top by base (F)
+      n  mean   max  hits    p9
+F                              
+F3  327 0.061 0.288   160 0.235
+F1  237 0.017 0.240    58 0.161
+F2  148 0.002 0.098     6 0.136
+F0   23 0.000 0.000     0 0.095
+
+Top by oxidant (G)
+      n  mean   max  hits    p9
+G                              
+G0  377 0.064 0.288   219 0.242
+G1  358 0.000 0.040     5 0.129
+
+Top by Ni salt (H)
+      n  mean   max  hits    p9
+H                              
+H3  216 0.041 0.288    84 0.198
+H1  374 0.041 0.287   138 0.210
+H2  134 0.000 0.032     2 0.110
+H0   11 0.000 0.000     0 0.113
+
+Top by MOF/ligand class (I)
+      n  mean   max  hits    p9
+I                              
+I1  218 0.033 0.288    74 0.179
+I2  289 0.054 0.287   131 0.213
+I3  185 0.004 0.124     9 0.155
+I0   43 0.013 0.100    10 0.192
+
+Top by ligand (J)
+      n  mean   max  hits    p9
+J                              
+J5  134 0.060 0.288    65 0.192
+J2  170 0.073 0.287    98 0.234
+J0  124 0.019 0.150    35 0.211
+J4   35 0.004 0.124     1 0.174
+J1   44 0.009 0.111     7 0.178

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="24" font-family="Arial" font-size="17" font-weight="700">NiBr2+THIQ-5ul-495ulDMA-200-(+).d.csv | [NiBr2(C18H20N2)+H]+ target neutral adduct</text>
+<line x1="70" y1="305" x2="875" y2="305" stroke="#222" stroke-width="1"/>
+<line x1="70" y1="45" x2="70" y2="305" stroke="#222" stroke-width="1"/>
+<text x="690" y="24" font-family="Arial" font-size="13"><tspan fill="#1f77b4">observed</tspan> / <tspan fill="#d62728">theory</tspan></text>
+<line x1="6.41" y1="305" x2="6.41" y2="310" stroke="#222"/>
+<text x="6.41" y="327" text-anchor="middle" font-family="Arial" font-size="11">479</text>
+<line x1="92.10" y1="305" x2="92.10" y2="310" stroke="#222"/>
+<text x="92.10" y="327" text-anchor="middle" font-family="Arial" font-size="11">480</text>
+<line x1="177.79" y1="305" x2="177.79" y2="310" stroke="#222"/>
+<text x="177.79" y="327" text-anchor="middle" font-family="Arial" font-size="11">481</text>
+<line x1="263.49" y1="305" x2="263.49" y2="310" stroke="#222"/>
+<text x="263.49" y="327" text-anchor="middle" font-family="Arial" font-size="11">482</text>
+<line x1="349.18" y1="305" x2="349.18" y2="310" stroke="#222"/>
+<text x="349.18" y="327" text-anchor="middle" font-family="Arial" font-size="11">483</text>
+<line x1="434.87" y1="305" x2="434.87" y2="310" stroke="#222"/>
+<text x="434.87" y="327" text-anchor="middle" font-family="Arial" font-size="11">484</text>
+<line x1="520.56" y1="305" x2="520.56" y2="310" stroke="#222"/>
+<text x="520.56" y="327" text-anchor="middle" font-family="Arial" font-size="11">485</text>
+<line x1="606.25" y1="305" x2="606.25" y2="310" stroke="#222"/>
+<text x="606.25" y="327" text-anchor="middle" font-family="Arial" font-size="11">486</text>
+<line x1="691.94" y1="305" x2="691.94" y2="310" stroke="#222"/>
+<text x="691.94" y="327" text-anchor="middle" font-family="Arial" font-size="11">487</text>
+<line x1="777.63" y1="305" x2="777.63" y2="310" stroke="#222"/>
+<text x="777.63" y="327" text-anchor="middle" font-family="Arial" font-size="11">488</text>
+<line x1="863.32" y1="305" x2="863.32" y2="310" stroke="#222"/>
+<text x="863.32" y="327" text-anchor="middle" font-family="Arial" font-size="11">489</text>
+<line x1="949.01" y1="305" x2="949.01" y2="310" stroke="#222"/>
+<text x="949.01" y="327" text-anchor="middle" font-family="Arial" font-size="11">490</text>
+<text x="450.0" y="348" text-anchor="middle" font-family="Arial" font-size="13">m/z</text>
+<line x1="172.83" y1="305" x2="172.83" y2="194.39" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+<line x1="172.79" y1="305" x2="172.79" y2="184.68" stroke="#1f77b4" stroke-width="2"/>
+<line x1="258.79" y1="305" x2="258.79" y2="282.39" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+<line x1="264.65" y1="305" x2="264.65" y2="302.35" stroke="#1f77b4" stroke-width="2"/>
+<line x1="344.00" y1="305" x2="344.00" y2="45.00" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+<line x1="344.01" y1="305" x2="344.01" y2="45.00" stroke="#1f77b4" stroke-width="2"/>
+<line x1="429.95" y1="305" x2="429.95" y2="250.32" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+<line x1="430.16" y1="305" x2="430.16" y2="288.16" stroke="#1f77b4" stroke-width="2"/>
+<line x1="515.16" y1="305" x2="515.16" y2="106.03" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+<line x1="515.36" y1="305" x2="515.36" y2="81.18" stroke="#1f77b4" stroke-width="2"/>
+<line x1="601.08" y1="305" x2="601.08" y2="261.50" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+<line x1="601.59" y1="305" x2="601.59" y2="291.57" stroke="#1f77b4" stroke-width="2"/>
+<line x1="686.29" y1="305" x2="686.29" y2="247.10" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+<line x1="686.95" y1="305" x2="686.95" y2="224.74" stroke="#1f77b4" stroke-width="2"/>
+<line x1="772.17" y1="305" x2="772.17" y2="292.04" stroke="#d62728" stroke-width="4" opacity="0.55"/>
+</svg>
