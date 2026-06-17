@@ -4,8 +4,7 @@ This file summarizes the first curated release-copy pass.
 
 ## Included From Working Archive
 
-- `01_manuscript_support/` -> `docs/manuscript_support/`
-- cleaned top-level files from `AI dicussion/` -> `ai_discussion/`
+- cleaned AI discussion HTML files from `AI dicussion/` -> `ai_discussion/`
 - `Phase1-Initial/` canonical dataset -> `data/reaction_optimization/phase1_initial/`
 - `Phase2-1-QD/` -> `data/reaction_optimization/phase2_qd/`
 - `Phase2-2-BO/` -> `data/reaction_optimization/phase2_bo/`
@@ -17,7 +16,6 @@ This file summarizes the first curated release-copy pass.
 - selected final assets from `publication_ready_figures/` -> `figures/final_publication_assets/`
 - `figure5_redraw/` -> `figures/figure5_uv_ms_redraw/`
 - selected figure-regeneration folders -> `figures/regeneration/`
-- `tools/` -> `tools/`
 
 ## Excluded
 
@@ -29,6 +27,7 @@ This file summarizes the first curated release-copy pass.
 - raw MS vendor `.d` directories
 - old manuscript archives
 - generated document-check folders
+- internal drafting and review notes
 - full Z-drive figure snapshot and PowerPoint files
 
 ## Known Follow-Up

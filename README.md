@@ -15,9 +15,7 @@ This is a release-oriented subset of the working archive. Large raw instrument f
 - `figures/final_publication_assets/` - selected final figure assets copied from the synchronized publication-figure snapshot.
 - `figures/figure5_uv_ms_redraw/` - Figure 5 UV-vis/MS redraw workflow and exported assets.
 - `figures/regeneration/` - figure-regeneration scripts and source data for selected figures.
-- `ai_discussion/` - cleaned AI discussion HTML/Markdown provenance files.
-- `docs/manuscript_support/` - claim traceability and manuscript-support notes.
-- `tools/` - local utility scripts used for manuscript/SI checking.
+- `ai_discussion/` - cleaned AI discussion HTML provenance files.
 
 ## Reproducing Key Analyses
 
@@ -55,7 +53,7 @@ The canonical reaction tables are:
 - `data/reaction_optimization/phase2_qd/Tetrahydroisoquinoline.xlsx`
 - `data/reaction_optimization/phase2_bo/Tetrahydroisoquinoline_ratio.xlsx`
 
-The accompanying READMEs document the row counts and manuscript cross-checks.
+The accompanying READMEs document row counts and dataset provenance.
 
 ### SHAP Analysis
 
@@ -75,7 +73,7 @@ data/phase3_shap/data-en.xlsx
 
 - The files `figures/final_publication_assets/Figure6_or_7_check_numbering.*` should be renamed after final manuscript figure numbering is fixed.
 - No manuscript or SI `.docx` files are included.
-- No raw `.mhtml` AI exports are included; only cleaned HTML/Markdown summaries are included.
+- No raw `.mhtml` AI exports are included; only cleaned HTML discussion archives are included.
 - Third-party literature PDFs are not included.
 - Large raw MS vendor folders and raw F-NMR spectra should be deposited separately if required for publication.
 

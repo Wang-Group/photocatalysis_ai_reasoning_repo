@@ -10,8 +10,7 @@ This repository is designed for public code/data release. It does not mirror the
 - Processed ESI-MS isotope-fit outputs.
 - Processed F-NMR result workbook and analysis code.
 - Selected final figure assets and figure-generation scripts/data.
-- Cleaned AI-discussion HTML/Markdown provenance files.
-- Manuscript-support claim-traceability notes.
+- Cleaned AI-discussion HTML provenance files.
 
 ## Excluded From Git
 
@@ -21,6 +20,7 @@ The following materials are intentionally excluded from this Git repo:
 - Raw AI browser exports (`.mhtml`) and raw AI conversation Word export files.
 - Third-party literature PDFs.
 - Old manuscript drafts and local publication-preparation audit outputs.
+- Internal drafting and review notes.
 - Full Z-drive figure snapshots and PowerPoint source files.
 - Raw MS vendor `.d` directories.
 - Raw F-NMR spectra directories.
