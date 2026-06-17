@@ -9,4 +9,4 @@ This folder contains the canonical phase-1 table for the tetrahydroisoquinoline 
 
 This table matches the first 334 rows of `../Phase2-1-QD/Tetrahydroisoquinoline.xlsx` and uses the final-analysis P2/P3 interpretation. The historical DoE-provenance workbook is now stored under `../Phase2-1-QD/example-batch1/Tetrahydroisoquinoline(MAP_Elites_1).xlsx`.
 
-For provenance, the previous 516-row QD-duplicate copy was backed up as `Tetrahydroisoquinoline_516row_QD_duplicate_backup_20260504.xlsx`.
+The previous 516-row QD-duplicate copy is not included in this curated release.

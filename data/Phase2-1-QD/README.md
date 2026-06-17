@@ -20,9 +20,9 @@ Run from this folder:
 python .\example-batch1\generate_batch1_qd.py
 ```
 
-The script reads:
+The script reads the archived batch-1 input table:
 
-- `../Phase1-Initial/Tetrahydroisoquinoline(MAP_Elites_1).xlsx`
+- `example-batch1/Tetrahydroisoquinoline(MAP_Elites_1).xlsx`
 
 and writes:
 

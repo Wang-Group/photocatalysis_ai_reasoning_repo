@@ -71,9 +71,8 @@ def generate_candidates(data: pd.DataFrame, seed: int) -> pd.DataFrame:
 
 
 def parse_args() -> argparse.Namespace:
-    root = Path(__file__).resolve().parents[2]
     example_dir = Path(__file__).resolve().parent
-    default_input = root / "Phase1-Initial" / "Tetrahydroisoquinoline(MAP_Elites_1).xlsx"
+    default_input = example_dir / "Tetrahydroisoquinoline(MAP_Elites_1).xlsx"
     default_output = example_dir / "MAP_Elites_1_reproduced.csv"
     default_expected = example_dir / "MAP_Elites_1.csv"
 

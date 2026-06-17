@@ -5,10 +5,10 @@ This file summarizes the first curated release-copy pass.
 ## Included From Working Archive
 
 - cleaned AI discussion HTML files from `AI dicussion/` -> `ai_discussion/`
-- `Phase1-Initial/` canonical dataset -> `data/reaction_optimization/phase1_initial/`
-- `Phase2-1-QD/` -> `data/reaction_optimization/phase2_qd/`
-- `Phase2-2-BO/` -> `data/reaction_optimization/phase2_bo/`
-- `Phase3-SHAP/` -> `data/phase3_shap/`
+- `Phase1-Initial/` canonical dataset -> `data/Phase1-Initial/`
+- `Phase2-1-QD/` -> `data/Phase2-1-QD/`
+- `Phase2-2-BO/` -> `data/Phase2-2-BO/`
+- `Phase3-SHAP/` -> `data/Phase3-SHAP/`
 - `BO-tert-butylamine/` -> `data/tert_butylamine_bo/`
 - non-PDF files from `UV-Visible titration experiments and equilibrium constants/` -> `data/uvvis_titration/`
 - `MS_raw_data_and_isotope_fits/MS_fit_results/` -> `data/ms_isotope_fits/MS_fit_results/`

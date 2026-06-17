@@ -6,8 +6,10 @@ This is a release-oriented subset of the working archive. Large raw instrument f
 
 ## Repository Contents
 
-- `data/reaction_optimization/` - phase-1 initial exploration, QD exploration, and BO cumulative reaction tables.
-- `data/phase3_shap/` - SHAP/modeling workbook and original analysis notebook.
+- `data/Phase1-Initial/` - initial exploration table for the THIQ model reaction.
+- `data/Phase2-1-QD/` - quality-diversity exploration table and batch-1 provenance example.
+- `data/Phase2-2-BO/` - Bayesian optimization cumulative table and batch-1 provenance example.
+- `data/Phase3-SHAP/` - SHAP/modeling workbook and original analysis notebook.
 - `data/tert_butylamine_bo/` - tert-butylamine BO and reasoning-guided experiment tables.
 - `data/uvvis_titration/` - Ni/LiCl/THIQ UV-vis titration workbook, fitting script, and generated fit summaries.
 - `data/ms_isotope_fits/` - processed ESI-MS isotope-fit outputs.
@@ -49,9 +51,9 @@ python run_f_nmr_analysis.py
 
 The canonical reaction tables are:
 
-- `data/reaction_optimization/phase1_initial/Tetrahydroisoquinoline.xlsx`
-- `data/reaction_optimization/phase2_qd/Tetrahydroisoquinoline.xlsx`
-- `data/reaction_optimization/phase2_bo/Tetrahydroisoquinoline_ratio.xlsx`
+- `data/Phase1-Initial/Tetrahydroisoquinoline.xlsx`
+- `data/Phase2-1-QD/Tetrahydroisoquinoline.xlsx`
+- `data/Phase2-2-BO/Tetrahydroisoquinoline_ratio.xlsx`
 
 The accompanying READMEs document row counts and dataset provenance.
 
@@ -60,13 +62,13 @@ The accompanying READMEs document row counts and dataset provenance.
 The original SHAP notebook is:
 
 ```text
-data/phase3_shap/raw_data_analysis.ipynb
+data/Phase3-SHAP/raw_data_analysis.ipynb
 ```
 
 The translated English workbook is:
 
 ```text
-data/phase3_shap/data-en.xlsx
+data/Phase3-SHAP/data-en.xlsx
 ```
 
 ## Important Notes Before Public Release
