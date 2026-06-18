@@ -1,5 +1,5 @@
 {
-  "uv_zip": "C:\\Users\\yibinjiang\\Downloads\\UV.zip",
+  "uv_zip": "UV.zip (not included; expected to contain UV/S93.xlsx, UV/S96.xlsx, UV/S99.xlsx, and UV/S100.xlsx)",
   "uv_panels": {
     "A": [
       "UV/S100.xlsx",
@@ -9,7 +9,7 @@
       "UV/S93.xlsx"
     ],
     "C": [
-      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\UV-Visible titration experiments and equilibrium constants\\uvvis_ni_li_thiq_species_distribution_1to3.csv"
+      "uvvis_ni_li_thiq_species_distribution_1to3.csv"
     ],
     "D": [
       "UV/S96.xlsx"
@@ -18,8 +18,8 @@
       "UV/S99.xlsx"
     ],
     "F": [
-      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\20260603\\MS_fit_results\\target_complex_fits.csv",
-      "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\20260603\\MS_fit_results\\isotope_overlay_plots\\target_NiBr2_THIQ_THIQ_minus_2H_protonated_dibromide_DMA200_plot_data.csv"
+      "target_complex_fits.csv",
+      "isotope_overlay_plots/target_NiBr2_THIQ_THIQ_minus_2H_protonated_dibromide_DMA200_plot_data.csv"
     ]
   },
   "ms_fit_row": {

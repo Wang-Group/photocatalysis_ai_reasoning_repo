@@ -4,6 +4,7 @@ import csv
 import html
 import io
 import json
+import os
 import zipfile
 from pathlib import Path
 
@@ -17,11 +18,11 @@ import pandas as pd
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 
-ROOT = Path(__file__).resolve().parents[1]
-OUT_DIR = ROOT / "figure5_redraw"
-UV_ZIP = Path(r"C:\Users\yibinjiang\Downloads\UV.zip")
-FIT_DIR = ROOT / "UV-Visible titration experiments and equilibrium constants"
-MS_DIR = ROOT / "20260603" / "MS_fit_results"
+ROOT = Path(__file__).resolve().parent
+OUT_DIR = ROOT
+UV_ZIP = Path(os.environ.get("UV_ZIP", ROOT / "UV.zip"))
+FIT_DIR = ROOT
+MS_DIR = ROOT
 
 OUT_STEM = OUT_DIR / "Figure5_UV_MS_publication"
 OUT_HTML = OUT_DIR / "Figure5_UV_MS_combined.html"

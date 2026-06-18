@@ -24,14 +24,14 @@ The following materials are intentionally excluded from this Git repo:
 - Full Z-drive figure snapshots and PowerPoint source files.
 - Raw MS vendor `.d` directories.
 - Raw F-NMR spectra directories.
+- Raw UV-vis archive `UV.zip` used for full Figure 5 redraw regeneration; derived fit/plot-data files and exported Figure 5 assets are included.
 
 ## Recommended Separate Deposits
 
 For publication, deposit large raw instrument data separately on Zenodo, OSF, institutional storage, or another journal-approved repository:
 
-- Raw MS vendor data from the working archive:
-  `C:\Users\yibinjiang\Desktop\paper_data_arrangement\MS_raw_data_and_isotope_fits`
-- Raw F-NMR spectra from the working archive:
-  `C:\Users\yibinjiang\Desktop\paper_data_arrangement\F_NMR_Data_analysis\dataset`
+- Raw MS vendor data from the authors' working archive.
+- Raw F-NMR spectra from the authors' working archive.
+- Raw UV-vis archive used for full Figure 5 redraw regeneration, if journal/reviewer access to raw spectra is requested.
 
 After deposition, add the DOI or accession URL here and in the manuscript/SI data-availability statement.

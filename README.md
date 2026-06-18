@@ -71,9 +71,18 @@ The translated English workbook is:
 data/Phase3-SHAP/data-en.xlsx
 ```
 
-## Important Notes Before Public Release
+### Figure 5 Redraw
 
-- The files `figures/final_publication_assets/Figure6_or_7_check_numbering.*` should be renamed after final manuscript figure numbering is fixed.
+Final exported Figure 5 assets and derived fit/plot-data files are included in:
+
+```text
+figures/figure5_uv_ms_redraw/
+```
+
+To regenerate the full Figure 5 redraw from the raw UV-vis workbooks, place `UV.zip` in that folder or set the `UV_ZIP` environment variable to the raw archive path before running the generation scripts.
+
+## Release Notes
+
 - No manuscript or SI `.docx` files are included.
 - No raw `.mhtml` AI exports are included; only cleaned HTML discussion archives are included.
 - Third-party literature PDFs are not included.
@@ -81,10 +90,6 @@ data/Phase3-SHAP/data-en.xlsx
 
 ## Provenance
 
-This curated release repo was created from:
-
-```text
-C:\Users\yibinjiang\Desktop\paper_data_arrangement
-```
+This curated release repo was created from the authors' local working archive.
 
 See `DATA_AVAILABILITY.md` for included/excluded data decisions.

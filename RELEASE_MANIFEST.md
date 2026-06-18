@@ -32,6 +32,5 @@ This file summarizes the first curated release-copy pass.
 
 ## Known Follow-Up
 
-- Rename `figures/final_publication_assets/Figure6_or_7_check_numbering.*` once final manuscript figure numbering is confirmed.
 - Add a license file after deciding the public reuse license.
 - Add external raw-data DOI/accession links after deposition.

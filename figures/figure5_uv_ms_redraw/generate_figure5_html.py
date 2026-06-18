@@ -5,20 +5,21 @@ import html
 import io
 import json
 import math
+import os
 import zipfile
 from pathlib import Path
 
 import pandas as pd
 
 
-ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_UV_ZIP = Path(r"C:\Users\yibinjiang\Downloads\UV.zip")
-OUT_DIR = ROOT / "figure5_redraw"
+ROOT = Path(__file__).resolve().parent
+DEFAULT_UV_ZIP = Path(os.environ.get("UV_ZIP", ROOT / "UV.zip"))
+OUT_DIR = ROOT
 OUT_HTML = OUT_DIR / "Figure5_UV_MS_combined.html"
 OUT_META = OUT_DIR / "Figure5_UV_MS_sources.json"
 
-FIT_DIR = ROOT / "UV-Visible titration experiments and equilibrium constants"
-MS_DIR = ROOT / "20260603" / "MS_fit_results"
+FIT_DIR = ROOT
+MS_DIR = ROOT
 
 
 COLORS = {

@@ -6,5 +6,5 @@
   "cosine_binned": 0.9307606239942429,
   "nrmse_binned": 0.16365991054825568,
   "weighted_abs_mass_error_Da_binned": 0.0023097185688357347,
-  "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_binned_NiBr2_THIQ_DMA200_plot_data.csv"
+  "plot_data_csv": "target_NiBr2_B1_DMAc2H_binned_NiBr2_THIQ_DMA200_plot_data.csv"
 }

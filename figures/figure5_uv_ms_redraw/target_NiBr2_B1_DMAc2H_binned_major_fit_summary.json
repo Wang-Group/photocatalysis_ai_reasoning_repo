@@ -6,6 +6,6 @@
   "cosine_binned_major": 0.9997302076723298,
   "nrmse_binned_major": 0.011368871975706298,
   "weighted_abs_mass_error_Da_binned_major": 0.001177636816781474,
-  "plot_data_csv": "C:\\Users\\yibinjiang\\Desktop\\paper_data_arrangement\\figure5_redraw\\target_NiBr2_B1_DMAc2H_binned_major_NiBr2_THIQ_DMA200_plot_data.csv",
+  "plot_data_csv": "target_NiBr2_B1_DMAc2H_binned_major_NiBr2_THIQ_DMA200_plot_data.csv",
   "display_note": "Major isotope envelope shown from m/z 524-531; higher-mass weak theoretical peaks were excluded from the figure because the local observed window contains unrelated background/adduct peaks."
 }
