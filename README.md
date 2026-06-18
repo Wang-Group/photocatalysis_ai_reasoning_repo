@@ -1,6 +1,6 @@
-# Reasoning-Guided Optimization of Photocatalytic C-N Coupling
+# AI-Reasoning-in-the-loop Optimization Reveals Low-Valent Nickel Stabilization by a Thioxanthone Additive in Photocatalytic C‒N Coupling
 
-This repository contains curated data, analysis code, figure-generation files, and cleaned AI-discussion provenance for the manuscript on reasoning-guided optimization of diaryl-ketone/Ni photocatalytic C-N coupling.
+This repository contains curated data, analysis code, figure-generation files, and cleaned AI-discussion provenance for the manuscript titled "AI-Reasoning-in-the-loop Optimization Reveals Low-Valent Nickel Stabilization by a Thioxanthone Additive in Photocatalytic C‒N Coupling."
 
 This is a release-oriented subset of the working archive. Large raw instrument folders, third-party literature PDFs, manuscript Word drafts, and raw browser exports are intentionally excluded.
 
