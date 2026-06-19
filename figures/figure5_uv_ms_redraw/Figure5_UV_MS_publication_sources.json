@@ -1,9 +1,9 @@
 {
-  "uv_zip": "UV.zip (not included; expected to contain UV/S93.xlsx, UV/S96.xlsx, UV/S99.xlsx, and UV/S100.xlsx)",
+  "uv_zip": "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\UV.zip",
   "outputs": [
-    "Figure5_UV_MS_publication.png",
-    "Figure5_UV_MS_publication.pdf",
-    "Figure5_UV_MS_publication.svg"
+    "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\Figure5_UV_MS_publication.png",
+    "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\Figure5_UV_MS_publication.pdf",
+    "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\Figure5_UV_MS_publication.svg"
   ],
   "panels": {
     "A": [
@@ -14,9 +14,9 @@
       "UV/S93.xlsx"
     ],
     "C": [
-      "stepwise_1to2_uvvis_speciation_395_800.csv",
-      "stepwise_1to2_uvvis_endmember_spectra_395_800.csv",
-      "stepwise_1to2_uvvis_fit_summary_395_800.json"
+      "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\stepwise_1to2_uvvis_speciation_395_800.csv",
+      "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\stepwise_1to2_uvvis_endmember_spectra_395_800.csv",
+      "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\stepwise_1to2_uvvis_fit_summary_395_800.json"
     ],
     "D": [
       "UV/S96.xlsx"
@@ -30,8 +30,8 @@
       "UV.zip photo basename: 8-440nm-1h-expose to air.jpg"
     ],
     "F": [
-      "target_NiBr2_B1_DMAc2H_binned_major_fit_summary.json",
-      "target_NiBr2_B1_DMAc2H_binned_major_NiBr2_THIQ_DMA200_plot_data.csv"
+      "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\target_NiBr2_B1_DMAc2H_binned_major_fit_summary.json",
+      "C:\\Users\\yibinjiang\\Documents\\GitHub\\photocatalysis_ai_reasoning_repo\\figures\\figure5_uv_ms_redraw\\target_NiBr2_B1_DMAc2H_binned_major_NiBr2_THIQ_DMA200_plot_data.csv"
     ]
   },
   "notes": [

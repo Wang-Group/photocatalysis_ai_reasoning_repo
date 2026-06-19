@@ -253,11 +253,19 @@ def plot_b(ax, s93: pd.DataFrame) -> None:
         (f"NiBr2{DOT}glyme + LiCl + 36eq THIQ", "36", COLORS["orange"]),
     ]
     for col, label, color in series:
-        x, y = xy(s93, col, 395, 700)
+        x, y = xy(s93, col, 395, 800)
         ax.plot(x, y, color=color, lw=1.25 if label != "36" else 1.7, label=label)
-    style_uv_axis(ax, (395, 700), (0, 0.64), ylabel=False)
+    style_uv_axis(ax, (395, 800), (0, 0.64), ylabel=False)
     centered_title(ax, "B1 titration")
-    compact_legend(ax, loc="upper right", title="eq", title_fontsize=6.7, ncol=2, columnspacing=0.7)
+    compact_legend(
+        ax,
+        loc="center left",
+        bbox_to_anchor=(1.01, 0.52),
+        title="eq",
+        title_fontsize=6.7,
+        ncol=1,
+        borderaxespad=0.0,
+    )
 
 
 def plot_c(ax) -> None:
@@ -359,14 +367,14 @@ def plot_c(ax) -> None:
         label="Ni-(B1)$_2$",
     )
     iax.axvspan(440, 450, color=COLORS["yellow"], alpha=0.22, lw=0)
-    iax.set_xlim(420, 540)
+    iax.set_xlim(395, 800)
+    iax.set_xticks([400, 600, 800])
     iax.set_ylim(0, 0.62)
     centered_title(iax, "Endmember absorbance", fontsize=5.9, pad=1)
     iax.set_xlabel("nm", fontsize=5.6, labelpad=0)
     iax.set_ylabel("A", fontsize=5.6, labelpad=0)
     iax.tick_params(labelsize=5.4, length=1.8, width=0.6)
     iax.grid(True, color=GRID, lw=0.4)
-    iax.legend(frameon=False, fontsize=5.0, loc="upper right", handlelength=1.0, handletextpad=0.22)
     for side in ["left", "bottom"]:
         iax.spines[side].set_color(AXIS)
         iax.spines[side].set_linewidth(0.65)

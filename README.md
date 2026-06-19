@@ -26,7 +26,7 @@ For questions about the manuscript or repository, contact:
 - `data/ms_isotope_fits/` - processed ESI-MS isotope-fit outputs.
 - `data/f_nmr_processed/` - processed F-NMR output table and analysis code; raw spectra are excluded from Git.
 - `figures/final_publication_assets/` - selected final figure assets copied from the synchronized publication-figure snapshot.
-- `figures/figure5_uv_ms_redraw/` - Figure 5 UV-vis/MS redraw workflow and exported assets.
+- `figures/figure5_uv_ms_redraw/` - Figure 5 UV-vis/MS redraw workflow, raw UV-vis archive, derived plot data, and exported assets.
 - `figures/regeneration/` - figure-regeneration scripts and source data for selected figures.
 - `ai_discussion/` - cleaned AI discussion HTML provenance files.
 
@@ -90,7 +90,7 @@ Final exported Figure 5 assets and derived fit/plot-data files are included in:
 figures/figure5_uv_ms_redraw/
 ```
 
-To regenerate the full Figure 5 redraw from the raw UV-vis workbooks, place `UV.zip` in that folder or set the `UV_ZIP` environment variable to the raw archive path before running the generation scripts.
+The raw UV-vis archive `UV.zip` is included in that folder. To regenerate the full Figure 5 redraw, run the generation scripts from `figures/figure5_uv_ms_redraw/`; alternatively, set the `UV_ZIP` environment variable to another raw archive path.
 
 ## Release Notes
 
