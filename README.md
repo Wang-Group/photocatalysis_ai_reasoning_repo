@@ -10,7 +10,10 @@ Robotic platform hardware-control code is available at [YeYXYeY/photocatalysis_a
 
 ## Contact
 
-For questions about the manuscript or repository, contact Cheng Wang at [wangchengxmu@xmu.edu.cn](mailto:wangchengxmu@xmu.edu.cn).
+For questions about the manuscript or repository, contact:
+
+- Cheng Wang: [wangchengxmu@xmu.edu.cn](mailto:wangchengxmu@xmu.edu.cn)
+- Yibin Jiang: [yibinjiang@xmu.edu.cn](mailto:yibinjiang@xmu.edu.cn)
 
 ## Repository Contents
 
