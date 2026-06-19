@@ -4,6 +4,10 @@ This repository contains curated data, analysis code, figure-generation files, a
 
 This is a release-oriented subset of the working archive. Large raw instrument folders, third-party literature PDFs, manuscript Word drafts, and raw browser exports are intentionally excluded.
 
+## Related Repository
+
+Robotic platform hardware-control code is available at [YeYXYeY/photocatalysis_ai_reasoning_hardware_control](https://github.com/YeYXYeY/photocatalysis_ai_reasoning_hardware_control).
+
 ## Repository Contents
 
 - `data/Phase1-Initial/` - initial exploration table for the THIQ model reaction.
