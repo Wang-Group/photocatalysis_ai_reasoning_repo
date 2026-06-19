@@ -8,6 +8,10 @@ This is a release-oriented subset of the working archive. Large raw instrument f
 
 Robotic platform hardware-control code is available at [YeYXYeY/photocatalysis_ai_reasoning_hardware_control](https://github.com/YeYXYeY/photocatalysis_ai_reasoning_hardware_control).
 
+## Contact
+
+For questions about the manuscript or repository, contact Cheng Wang at [wangchengxmu@xmu.edu.cn](mailto:wangchengxmu@xmu.edu.cn).
+
 ## Repository Contents
 
 - `data/Phase1-Initial/` - initial exploration table for the THIQ model reaction.
