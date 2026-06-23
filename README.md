@@ -23,6 +23,7 @@ For questions about the manuscript or repository, contact:
 - `data/Phase3-SHAP/` - SHAP/modeling workbook and original analysis notebook.
 - `data/tert_butylamine_bo/` - tert-butylamine BO and reasoning-guided experiment tables.
 - `data/uvvis_titration/` - Ni/LiCl/THIQ UV-vis titration workbook, fitting script, and generated fit summaries.
+- `data/uvvis_20260622_itx_licl_controls/` - raw/exported UV-vis controls and photos for ITX/LiCl/B1 irradiation experiments supporting SI Figures S101-S103.
 - `data/ms_isotope_fits/` - processed ESI-MS isotope-fit outputs.
 - `data/f_nmr_processed/` - processed F-NMR output table and analysis code; raw spectra are excluded from Git.
 - `figures/final_publication_assets/` - selected final figure assets copied from the synchronized publication-figure snapshot.
