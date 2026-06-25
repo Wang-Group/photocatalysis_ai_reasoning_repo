@@ -411,9 +411,9 @@ def plot_e(ax, s99: pd.DataFrame) -> None:
         (f"NiBr2{DOT}glyme + LiCl + THIQ (irradiated)", "no ITX", COLORS["gray"], "--"),
     ]
     for col, label, color, ls in series:
-        x, y = xy(s99, col, 410, 540)
+        x, y = xy(s99, col, 410, 800)
         ax.plot(x, y, color=color, ls=ls, lw=1.35, label=label)
-    style_uv_axis(ax, (410, 540), (0, 4.35), ylabel=False)
+    style_uv_axis(ax, (410, 800), (0, 4.35), ylabel=False)
     compact_legend(ax, loc="upper right", handlelength=1.1)
 
 
