@@ -1,0 +1,12 @@
+{
+  "all_manuscript_metrics_match": true,
+  "validated_targets": [
+    "P0C",
+    "P9"
+  ],
+  "comparison_tolerance": {
+    "relative": 0.0,
+    "absolute": 1e-12
+  },
+  "metric_note": "roc_auc_hard_label reproduces the historical notebook calculation from model.predict; roc_auc_probability is the conventional probability-based ROC-AUC."
+}

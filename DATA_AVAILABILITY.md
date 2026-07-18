@@ -5,7 +5,7 @@ This repository is designed for public code/data release. It does not mirror the
 ## Included
 
 - Processed and canonical reaction-optimization workbooks.
-- SHAP/modeling notebook and associated workbooks.
+- SHAP/modeling notebook, authoritative workbook, focused P0C/P9 reproduction script, processed model matrices, frozen split assignments, fitted models, numerical SHAP arrays, and regenerated plots.
 - UV-vis titration workbook, raw Figure 5 UV-vis archive, 20260622 ITX/LiCl/B1 UV-vis control data, analysis script, fit summaries, and generated summary figure.
 - Processed ESI-MS isotope-fit outputs.
 - Processed F-NMR result workbook and analysis code.

@@ -1,0 +1,7 @@
+target,split,median_yield,class_0,class_1
+P0C,full,0.0,690,267
+P0C,train,0.0,562,203
+P0C,test,0.0,128,64
+P9,full,0.1556178994857318,479,478
+P9,train,0.1556178994857318,385,380
+P9,test,0.1556178994857318,94,98
