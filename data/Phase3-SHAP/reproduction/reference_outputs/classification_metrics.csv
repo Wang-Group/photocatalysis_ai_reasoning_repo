@@ -1,3 +1,0 @@
-target,train_accuracy,test_accuracy,roc_auc_hard_label,roc_auc_probability,cv_best_accuracy,max_depth,min_samples_split,min_samples_leaf,confusion_tn,confusion_fp,confusion_fn,confusion_tp,expected_train_accuracy,matches_expected_train_accuracy,expected_test_accuracy,matches_expected_test_accuracy,expected_roc_auc_hard_label,matches_expected_roc_auc_hard_label
-P0C,0.9098039215686274,0.9114583333333334,0.90234375,0.974365234375,0.8771241830065358,10,2,10,119,9,8,56,0.9098039215686274,True,0.9114583333333334,True,0.90234375,True
-P9,0.7947712418300653,0.7864583333333334,0.7853886235345202,0.8152952670429875,0.7163398692810456,10,2,10,69,25,16,82,0.7947712418300653,True,0.7864583333333334,True,0.7853886235345202,True

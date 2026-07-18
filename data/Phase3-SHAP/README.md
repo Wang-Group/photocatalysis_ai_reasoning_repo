@@ -1,51 +1,50 @@
-# Phase 3 decision-tree and SHAP analysis
+# Phase 3 machine-learning analysis
 
-This folder contains the source workbook, historical notebook, and focused
-publication-facing reproduction of the P0C and P9 classifier/SHAP analyses.
+This folder contains the focused decision-tree and SHAP analysis used for the
+P0 product and P9 debromination pathway in Figure 4C.
 
-## Authoritative source
+## Model performance
 
-Use `数据.xlsx` for all analytical work. Its SHA-256 hash for this release is:
+The classifiers use median-binarized product outcomes, an 80/20 train/test
+split (`random_state = 42`), and five-fold grid search of decision-tree
+hyperparameters.
 
-```text
-5ebfd5edea6dc0c2180d9d3c19b9432ee17dbdf3b4947c9fc4916eed880944a4
-```
+| Target | Train accuracy | Test accuracy |
+|---|---:|---:|
+| P0 | 0.910 | 0.912 |
+| P9 | 0.795 | 0.786 |
 
-`data-en.xlsx` is retained only as a historical translation. It contains 16
-cells in `Overall Yield` that differ from the authoritative workbook, including
-15 nonzero values replaced by zero, and must not be used for model fitting.
+## Four leading SHAP features
 
-## Recommended reproduction
+| Target | Rank | Model feature | Manuscript label |
+|---|---:|---|---|
+| P0 | 1 | `B_ratio` | Amine loading |
+| P0 | 2 | `G_G0` | No added oxidant |
+| P0 | 3 | `G_ratio` | Oxidant loading |
+| P0 | 4 | `C_C3` | PS 3 |
+| P9 | 1 | `C_C3` | PS 3 |
+| P9 | 2 | `C_C2` | PS 2 |
+| P9 | 3 | `C_C4` | PS 4 |
+| P9 | 4 | `H_ratio` | Nickel loading |
 
-Run the focused analysis from `reproduction/`:
+These features support the manuscript interpretation that amine loading and
+oxidant selection are associated with productive P0 formation, whereas P9
+formation is strongly associated with the identity of the component initially
+encoded as a putative photosensitizer or photochemical additive.
+
+## Files
+
+- `model_inputs/condition_descriptors.csv`: one-hot-encoded categorical descriptors and loading variables.
+- `model_inputs/product_targets.csv`: aligned P0 and P9 product outcomes.
+- `analyze_p0_p9_shap.py`: decision-tree training and four-feature SHAP analysis.
+- `outputs/model_performance.csv`: classifier metrics and confusion matrices.
+- `outputs/top4_shap_features.csv`: ranked SHAP importance values and manuscript labels.
+- `outputs/shap_top4_P0.png` and `outputs/shap_top4_P9.png`: four-feature SHAP plots.
+- `original_run/`: original notebook and associated source workbooks.
+
+## Run
 
 ```powershell
-cd reproduction
 python -m pip install -r requirements.txt
-python reproduce_p0c_p9.py
+python analyze_p0_p9_shap.py
 ```
-
-The checked-in `reproduction/reference_outputs/` directory contains the
-validated release run. The script reproduces the manuscript-relevant stored
-metrics exactly:
-
-| Target | Train accuracy | Test accuracy | Historical hard-label AUC |
-|---|---:|---:|---:|
-| P0C | 0.9098 | 0.9115 | 0.9023 |
-| P9 | 0.7948 | 0.7865 | 0.7854 |
-
-The package also reports conventional probability ROC-AUC values, saves the
-model-ready matrix and split assignments, and preserves the fitted models,
-numerical SHAP arrays, importance tables, and regenerated beeswarm plots.
-
-## Historical notebook
-
-`raw_data_analysis.ipynb` preserves the original exploratory analysis and its
-stored figures. It is retained for provenance, but it is not the recommended
-execution entry point because its visible cells do not record all historical
-cleaning steps and some outputs came from different in-memory data states.
-
-The focused reproduction documents those ambiguities explicitly. It does not
-claim exact recovery of every historical SHAP value; it demonstrates exact
-recovery of the P0C/P9 classifier metrics and stable principal feature
-attributions.

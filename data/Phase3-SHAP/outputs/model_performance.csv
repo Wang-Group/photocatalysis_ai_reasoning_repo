@@ -1,0 +1,3 @@
+target,train_accuracy,test_accuracy,roc_auc_hard_label,roc_auc_probability,max_depth,min_samples_split,min_samples_leaf,confusion_tn,confusion_fp,confusion_fn,confusion_tp
+P0,0.9098039215686274,0.9114583333333334,0.90234375,0.974365234375,10,2,10,119,9,8,56
+P9,0.7947712418300653,0.7864583333333334,0.7853886235345202,0.8152952670429875,10,2,10,69,25,16,82

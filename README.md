@@ -20,7 +20,7 @@ For questions about the manuscript or repository, contact:
 - `data/Phase1-Initial/` - initial exploration table for the THIQ model reaction.
 - `data/Phase2-1-QD/` - quality-diversity exploration table and batch-1 provenance example.
 - `data/Phase2-2-BO/` - Bayesian optimization cumulative table and batch-1 provenance example.
-- `data/Phase3-SHAP/` - authoritative SHAP/modeling workbook, historical notebook, and reproducible P0C/P9 release analysis.
+- `data/Phase3-SHAP/` - focused P0/P9 decision-tree and four-feature SHAP analysis, with the original analysis run archived separately.
 - `data/tert_butylamine_bo/` - tert-butylamine BO and reasoning-guided experiment tables.
 - `data/uvvis_titration/` - Ni/LiCl/THIQ UV-vis titration workbook, fitting script, and generated fit summaries.
 - `data/uvvis_20260622_itx_licl_controls/` - raw/exported UV-vis controls and photos for ITX/LiCl/B1 irradiation experiments supporting SI Figures S101-S103.
@@ -69,29 +69,25 @@ The canonical reaction tables are:
 
 The accompanying READMEs document row counts and dataset provenance.
 
-### Decision-Tree and SHAP Analysis
+### P0/P9 Decision-Tree and SHAP Analysis
 
-The recommended publication-facing workflow is:
+The Phase 3 analysis used for Figure 4C is:
 
 ```powershell
-cd data\Phase3-SHAP\reproduction
+cd data\Phase3-SHAP
 python -m pip install -r requirements.txt
-python reproduce_p0c_p9.py
+python analyze_p0_p9_shap.py
 ```
 
-This reproduces the stored P0C and P9 classifier metrics, regenerates their
-SHAP analyses, and writes a complete audit trail to `generated/`. Validated
-release outputs are checked in under `reference_outputs/`.
+The folder contains aligned model inputs, classifier performance for P0 and P9,
+ranked SHAP importance values, and four-feature SHAP plots using the labels shown
+in the manuscript.
 
-The original notebook remains available as historical provenance:
+The original analysis notebook and associated workbooks are preserved in:
 
 ```text
-data/Phase3-SHAP/raw_data_analysis.ipynb
+data/Phase3-SHAP/original_run/
 ```
-
-Use `data/Phase3-SHAP/数据.xlsx` as the authoritative analytical workbook. The
-English workbook is retained only as a historical translation and must not be
-used for model fitting because several yield cells differ from the source.
 
 ### Figure 5 Redraw
 

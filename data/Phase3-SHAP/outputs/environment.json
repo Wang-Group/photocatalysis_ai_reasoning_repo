@@ -7,5 +7,6 @@
   "shap": "0.50.0",
   "matplotlib": "3.10.0",
   "joblib": "1.4.2",
-  "workbook_sha256": "5ebfd5edea6dc0c2180d9d3c19b9432ee17dbdf3b4947c9fc4916eed880944a4"
+  "train_test_split": "80/20",
+  "random_state": 42
 }
