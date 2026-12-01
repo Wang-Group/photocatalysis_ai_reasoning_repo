@@ -1,8 +1,8 @@
-# Human-AI-Guided Robotic Optimization Reveals Low-Valent Nickel Stabilization by a Thioxanthone Additive in Photocatalytic C‒N Coupling
+# A Human–AI-Guided Robotic Workflow for Optimizing Nickel-Catalyzed Photochemical C–N Coupling
 
-This repository contains curated data, analysis code, figure-generation files, and cleaned AI-discussion provenance for the manuscript titled "Human-AI-Guided Robotic Optimization Reveals Low-Valent Nickel Stabilization by a Thioxanthone Additive in Photocatalytic C‒N Coupling."
+This repository contains the reaction data, analysis code, figure-generation files, and human–AI discussion records for the manuscript. The data document the optimization of a model C–N coupling, the spectroscopic investigation of thioxanthone’s role under blue light, and the adaptation of reaction conditions to other amines.
 
-This is a release-oriented subset of the working archive. Large raw instrument folders, third-party literature PDFs, manuscript Word drafts, and raw browser exports are intentionally excluded.
+The manuscript's [original data archive is available on Zenodo](https://doi.org/10.5281/zenodo.20826345). This Git repository contains the files used for analysis and figure generation; it excludes large raw instrument folders, third-party literature PDFs, manuscript Word drafts, and raw browser exports.
 
 ## Related Repository
 
@@ -21,15 +21,15 @@ For questions about the manuscript or repository, contact:
 - `data/Phase2-1-QD/` - quality-diversity exploration table and batch-1 provenance example.
 - `data/Phase2-2-BO/` - Bayesian optimization cumulative table and batch-1 provenance example.
 - `data/Phase3-SHAP/` - focused P0/P9 decision-tree and four-feature SHAP analysis, with the original analysis run archived separately.
-- `data/tert_butylamine_bo/` - tert-butylamine BO and reasoning-guided experiment tables.
-- `data/uvvis_titration/` - Ni/LiCl/THIQ UV-vis titration workbook, fitting script, and generated fit summaries.
-- `data/uvvis_20260622_itx_licl_controls/` - raw/exported UV-vis controls and photos for ITX/LiCl/B1 irradiation experiments supporting SI Figures S101-S103.
+- `data/tert_butylamine_bo/` - separate experiment tables for fixed-space BO and for refinement of the condition transferred from aniline to tert-butylamine.
+- `data/uvvis_titration/` - Ni/LiCl/THIQ UV-Vis titration workbook, fitting script, and generated fit summaries.
+- `data/uvvis_20260622_itx_licl_controls/` - raw/exported UV-Vis controls and photos for ITX/LiCl/B1 irradiation experiments supporting SI Figures S101-S103.
 - `data/ms_isotope_fits/` - processed ESI-MS isotope-fit outputs.
 - `data/f_nmr_processed/` - processed F-NMR output table and analysis code; raw spectra are excluded from Git.
 - `figures/final_publication_assets/` - selected final figure assets copied from the synchronized publication-figure snapshot.
-- `figures/figure5_uv_ms_redraw/` - Figure 5 UV-vis/MS redraw workflow, raw UV-vis archive, derived plot data, and exported assets.
+- `figures/figure5_uv_ms_redraw/` - Figure 5 UV-Vis/MS redraw workflow, raw UV-Vis archive, derived plot data, and exported assets.
 - `figures/regeneration/` - figure-regeneration scripts and source data for selected figures.
-- `ai_discussion/` - cleaned AI discussion HTML provenance files.
+- `ai_discussion/` - HTML exports of the [GPT discussion](ai_discussion/GPT_discussion.html) and [Doubao discussion](ai_discussion/Doubao_photocatalysis_debromination_discussion.html).
 
 ## Reproducing Key Analyses
 
@@ -39,14 +39,14 @@ Use Python 3.10 or newer. A minimal shared environment is:
 python -m pip install -r requirements.txt
 ```
 
-### UV-vis Titration
+### UV-Vis Titration
 
 ```powershell
 cd data\uvvis_titration
 python analyze_ni_li_thiq_uvvis.py
 ```
 
-This regenerates the UV-vis fitting report, model-comparison tables, species distribution table, fitted component spectra, and summary figure.
+This regenerates the UV-Vis fitting report, model-comparison tables, species distribution table, fitted component spectra, and summary figure.
 
 ### F-NMR Processing
 
@@ -97,14 +97,13 @@ Final exported Figure 5 assets and derived fit/plot-data files are included in:
 figures/figure5_uv_ms_redraw/
 ```
 
-The raw UV-vis archive `UV.zip` is included in that folder. To regenerate the full Figure 5 redraw, run the generation scripts from `figures/figure5_uv_ms_redraw/`; alternatively, set the `UV_ZIP` environment variable to another raw archive path.
+The raw UV-Vis archive `UV.zip` is included in that folder. To regenerate the full Figure 5 redraw, run the generation scripts from `figures/figure5_uv_ms_redraw/`; alternatively, set the `UV_ZIP` environment variable to another raw archive path.
 
 ## Release Notes
 
 - No manuscript or SI `.docx` files are included.
 - No raw `.mhtml` AI exports are included; only cleaned HTML discussion archives are included.
 - Third-party literature PDFs are not included.
-- Large raw MS vendor folders and raw F-NMR spectra should be deposited separately if required for publication.
 
 ## Provenance
 
