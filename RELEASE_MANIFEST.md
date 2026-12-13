@@ -30,7 +30,7 @@ This file summarizes the first curated release-copy pass.
 - internal drafting and review notes
 - full Z-drive figure snapshot and PowerPoint files
 
-## Known Follow-Up
+## License and Data Archive
 
-- Add a license file after deciding the public reuse license.
-- Add external raw-data DOI/accession links after deposition.
+- Analysis and figure-generation code: [MIT License](LICENSE). See [Licensing](README.md#licensing) for scope.
+- Raw data: [Zenodo, DOI 10.5281/zenodo.20826345](https://doi.org/10.5281/zenodo.20826345) (CC BY 4.0).

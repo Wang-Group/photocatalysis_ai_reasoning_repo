@@ -8,6 +8,12 @@ The manuscript's [original data archive is available on Zenodo](https://doi.org/
 
 Robotic platform hardware-control code is available at [YeYXYeY/photocatalysis_ai_reasoning_hardware_control](https://github.com/YeYXYeY/photocatalysis_ai_reasoning_hardware_control).
 
+## Licensing
+
+The original analysis and figure-generation code in this repository, including code in notebooks, is released under the [MIT License](LICENSE). This license does not cover datasets, figure assets, or human–AI discussion records.
+
+The [raw data archived on Zenodo](https://doi.org/10.5281/zenodo.20826345) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [robot control software](https://github.com/YeYXYeY/photocatalysis_ai_reasoning_hardware_control/blob/main/LICENSE) has its own license.
+
 ## Contact
 
 For questions about the manuscript or repository, contact:

@@ -25,11 +25,8 @@ The following materials are intentionally excluded from this Git repo:
 - Raw MS vendor `.d` directories.
 - Raw F-NMR spectra directories.
 
-## Recommended Separate Deposits
+## Data Archive and Code License
 
-For publication, deposit large raw instrument data separately on Zenodo, OSF, institutional storage, or another journal-approved repository:
+The [raw data on Zenodo](https://doi.org/10.5281/zenodo.20826345) are available under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
 
-- Raw MS vendor data from the authors' working archive.
-- Raw F-NMR spectra from the authors' working archive.
-
-After deposition, add the DOI or accession URL here and in the manuscript/SI data-availability statement.
+The [MIT License](LICENSE) applies to the analysis and figure-generation code. See [Licensing](README.md#licensing) for details.
