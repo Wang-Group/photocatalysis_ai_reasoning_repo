@@ -11,18 +11,15 @@ from pathlib import Path
 import matplotlib as mpl
 import matplotlib.patheffects as pe
 import matplotlib.pyplot as plt
-from matplotlib.gridspec import GridSpec, GridSpecFromSubplotSpec
+from matplotlib.gridspec import GridSpec
 import cv2
 import numpy as np
 import pandas as pd
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 
-ROOT = Path(__file__).resolve().parent
-OUT_DIR = ROOT
-UV_ZIP = Path(os.environ.get("UV_ZIP", ROOT / "UV.zip"))
-FIT_DIR = ROOT
-MS_DIR = ROOT
+OUT_DIR = Path(__file__).resolve().parent
+UV_ZIP = Path(os.environ.get("UV_ZIP", OUT_DIR / "UV.zip"))
 
 OUT_STEM = OUT_DIR / "Figure5_UV_MS_publication"
 OUT_HTML = OUT_DIR / "Figure5_UV_MS_combined.html"
@@ -90,11 +87,11 @@ def read_zip_xlsx(member: str) -> pd.DataFrame:
 def make_photo_strip() -> np.ndarray:
     specs = [
         ("2.jpg", "before"),
-        ("6-440nm-1h.jpg", "440 nm, 1 h"),
-        ("8-440nm-1h-expose to air.jpg", "440 nm, 1 h + air"),
+        ("6-440nm-1h.jpg", "440 nm,\n1 h"),
+        ("8-440nm-1h-expose to air.jpg", "440 nm,\n1 h (air)"),
     ]
     try:
-        label_font = ImageFont.truetype("arial.ttf", 34)
+        label_font = ImageFont.truetype("arial.ttf", 52)
     except OSError:
         label_font = None
 
@@ -132,8 +129,8 @@ def make_photo_strip() -> np.ndarray:
     def crop_from_component(image: Image.Image, component: dict[str, float]) -> Image.Image:
         w, h = image.size
         sol_h = max(component["h"], 1.0)
-        crop_h = sol_h * 2.05
-        crop_w = crop_h * 0.54
+        crop_h = sol_h * 1.65
+        crop_w = crop_h * 0.44
         cx = component["cx"]
         center_y = component["cy"] - sol_h * 0.12
         x0 = int(round(cx - crop_w / 2))
@@ -163,17 +160,28 @@ def make_photo_strip() -> np.ndarray:
                 raise RuntimeError(f"No colored vial component detected for {basename}")
             target = min(components, key=lambda item: abs(item["cx"] - image.size[0] / 2) - 0.00002 * item["area"])
             crop = crop_from_component(image, target)
-            panel = Image.new("RGB", (300, 310), "white")
-            crop.thumbnail((160, 238), Image.LANCZOS)
-            panel.paste(crop, ((300 - crop.width) // 2, 10))
+            panel = Image.new("RGB", (280, 380), "white")
+            crop.thumbnail((240, 270), Image.LANCZOS)
+            panel.paste(crop, ((280 - crop.width) // 2, 0))
             draw = ImageDraw.Draw(panel)
-            draw.text((150, 287), label, fill=(0, 0, 0), anchor="mm", font=label_font)
+            draw.multiline_text(
+                (140, 326),
+                label,
+                fill=(0, 0, 0),
+                anchor="mm",
+                align="center",
+                spacing=0,
+                font=label_font,
+            )
             panels.append(panel)
 
-    strip = Image.new("RGB", (900, 310), "white")
+    strip = Image.new("RGB", (840, 380), "white")
     for i, panel in enumerate(panels):
-        strip.paste(panel, (i * 300, 0))
-    return np.asarray(strip)
+        strip.paste(panel, (i * 280, 0))
+    strip_rgba = np.asarray(strip.convert("RGBA")).copy()
+    white_background = np.all(strip_rgba[:, :, :3] >= 250, axis=2)
+    strip_rgba[white_background, 3] = 0
+    return strip_rgba
 
 
 def read_csv_dicts(path: Path) -> list[dict[str, str]]:
@@ -259,12 +267,13 @@ def plot_b(ax, s93: pd.DataFrame) -> None:
     centered_title(ax, "B1 titration")
     compact_legend(
         ax,
-        loc="center left",
-        bbox_to_anchor=(1.01, 0.52),
+        loc="upper right",
         title="eq",
         title_fontsize=6.7,
         ncol=1,
-        borderaxespad=0.0,
+        borderaxespad=0.2,
+        labelspacing=0.18,
+        handlelength=1.15,
     )
 
 
@@ -404,6 +413,7 @@ def plot_d(ax, s96: pd.DataFrame) -> None:
 
 
 def plot_e(ax, s99: pd.DataFrame) -> None:
+    panel_label(ax, "E")
     series = [
         (f"NiBr2{DOT}glyme + LiCl + THIQ + ITX", "before", COLORS["black"], "-"),
         (f"NiBr2{DOT}glyme + LiCl + THIQ + ITX (irradiated)", "440 nm, 1 h", COLORS["red"], "-"),
@@ -414,42 +424,33 @@ def plot_e(ax, s99: pd.DataFrame) -> None:
         x, y = xy(s99, col, 410, 800)
         ax.plot(x, y, color=color, ls=ls, lw=1.35, label=label)
     style_uv_axis(ax, (410, 800), (0, 4.35), ylabel=False)
+    centered_title(ax, "Irradiation response")
     compact_legend(ax, loc="upper right", handlelength=1.1)
 
-
-def plot_photo_strip(ax) -> None:
-    ax.imshow(make_photo_strip())
-    ax.set_xticks([])
-    ax.set_yticks([])
-    ax.set_facecolor("white")
-    for spine in ax.spines.values():
+    photo_ax = ax.inset_axes([0.18, 0.67, 0.50, 0.31], facecolor="white", zorder=6)
+    photo_ax.imshow(make_photo_strip())
+    photo_ax.set_xticks([])
+    photo_ax.set_yticks([])
+    for spine in photo_ax.spines.values():
         spine.set_visible(False)
 
-
-def plot_e_header(ax) -> None:
-    ax.set_axis_off()
-    ax.text(
-        -0.18,
-        0.48,
-        "E",
-        transform=ax.transAxes,
-        ha="left",
-        va="center",
-        fontsize=11,
-        fontweight="bold",
-        color=INK,
-    )
-    ax.text(
-        0.5,
-        0.48,
-        "Irradiation response",
-        transform=ax.transAxes,
-        ha="center",
-        va="center",
-        fontsize=8.5,
-        fontweight="bold",
-        color=INK,
-    )
+    inset = ax.inset_axes([0.43, 0.16, 0.54, 0.44])
+    for col, _label, color, ls in series:
+        x, y = xy(s99, col, 650, 800)
+        inset.plot(x, y, color=color, ls=ls, lw=1.15)
+    inset.set_xlim(650, 800)
+    inset.set_ylim(0.02, 0.12)
+    inset.set_xticks([650, 700, 750, 800])
+    inset.set_yticks([0.04, 0.08, 0.12])
+    inset.set_title("650-800 nm", fontsize=6.5, pad=1.0)
+    inset.grid(True, color=GRID, lw=0.36)
+    inset.set_axisbelow(True)
+    inset.tick_params(axis="both", labelsize=6.0, length=2.0, width=0.6, pad=1.2)
+    for side in ["top", "right"]:
+        inset.spines[side].set_visible(False)
+    for side in ["left", "bottom"]:
+        inset.spines[side].set_color(AXIS)
+        inset.spines[side].set_linewidth(0.6)
 
 
 def select_ms_fit_row() -> dict[str, str]:
@@ -484,7 +485,7 @@ def plot_f(ax) -> None:
     fit = select_ms_fit_row()
     centered_title(
         ax,
-        f"Major isotope envelope\n[NiBr$_2$(B1)(DMAc)$_2$H]$^+$; cosine = {float(fit['cosine_binned_major']):.4f}",
+        f"Major isotope envelope\n[NiBr$_2$(B1)(DMA)$_2$H]$^+$; cosine = {float(fit['cosine_binned_major']):.4f}",
         pad=3,
         fontsize=7.6,
     )
@@ -503,34 +504,23 @@ def build_figure() -> Path:
     s99 = read_zip_xlsx("UV/S99.xlsx")
     s100 = read_zip_xlsx("UV/S100.xlsx")
 
-    fig = plt.figure(figsize=(10.2, 6.25), dpi=300, facecolor="white")
-    gs = GridSpec(2, 3, figure=fig, wspace=0.35, hspace=0.48)
+    fig = plt.figure(figsize=(11.0, 6.25), dpi=300, facecolor="white")
+    gs = GridSpec(2, 3, figure=fig, wspace=0.22, hspace=0.48)
     ax_a = fig.add_subplot(gs[0, 0])
     ax_b = fig.add_subplot(gs[0, 1])
     ax_c = fig.add_subplot(gs[0, 2])
     ax_d = fig.add_subplot(gs[1, 0])
-    gs_e = GridSpecFromSubplotSpec(
-        3,
-        1,
-        subplot_spec=gs[1, 1],
-        height_ratios=[0.10, 0.34, 0.56],
-        hspace=0.10,
-    )
-    ax_e_header = fig.add_subplot(gs_e[0, 0])
-    ax_e_photo = fig.add_subplot(gs_e[1, 0])
-    ax_e = fig.add_subplot(gs_e[2, 0])
+    ax_e = fig.add_subplot(gs[1, 1])
     ax_f = fig.add_subplot(gs[1, 2])
 
     plot_a(ax_a, s93, s100)
     plot_b(ax_b, s93)
     plot_c(ax_c)
     plot_d(ax_d, s96)
-    plot_e_header(ax_e_header)
-    plot_photo_strip(ax_e_photo)
     plot_e(ax_e, s99)
     plot_f(ax_f)
 
-    fig.subplots_adjust(left=0.065, right=0.992, bottom=0.085, top=0.955, wspace=0.34, hspace=0.48)
+    fig.subplots_adjust(left=0.065, right=0.992, bottom=0.085, top=0.955, wspace=0.22, hspace=0.48)
 
     for suffix, kwargs in {
         ".png": {"dpi": 600},
@@ -541,15 +531,15 @@ def build_figure() -> Path:
     plt.close(fig)
 
     meta = {
-        "uv_zip": str(UV_ZIP),
-        "outputs": [str(OUT_STEM.with_suffix(s)) for s in [".png", ".pdf", ".svg"]],
+        "uv_zip": UV_ZIP.name,
+        "outputs": [OUT_STEM.with_suffix(s).name for s in [".png", ".pdf", ".svg"]],
         "panels": {
             "A": ["UV/S100.xlsx", "UV/S93.xlsx"],
             "B": ["UV/S93.xlsx"],
             "C": [
-                str(OUT_DIR / "stepwise_1to2_uvvis_speciation_395_800.csv"),
-                str(OUT_DIR / "stepwise_1to2_uvvis_endmember_spectra_395_800.csv"),
-                str(OUT_DIR / "stepwise_1to2_uvvis_fit_summary_395_800.json"),
+                "stepwise_1to2_uvvis_speciation_395_800.csv",
+                "stepwise_1to2_uvvis_endmember_spectra_395_800.csv",
+                "stepwise_1to2_uvvis_fit_summary_395_800.json",
             ],
             "D": ["UV/S96.xlsx"],
             "E": ["UV/S99.xlsx"],
@@ -559,14 +549,14 @@ def build_figure() -> Path:
                 "UV.zip photo basename: 8-440nm-1h-expose to air.jpg",
             ],
             "F": [
-                str(OUT_DIR / "target_NiBr2_B1_DMAc2H_binned_major_fit_summary.json"),
-                str(OUT_DIR / "target_NiBr2_B1_DMAc2H_binned_major_NiBr2_THIQ_DMA200_plot_data.csv"),
+                "target_NiBr2_B1_DMAc2H_binned_major_fit_summary.json",
+                "target_NiBr2_B1_DMAc2H_binned_major_NiBr2_THIQ_DMA200_plot_data.csv",
             ],
         },
         "notes": [
             "Visible-region UV-vis windows are used because several raw spectra saturate at absorbance 10 in the UV/near-UV.",
             "Panel C uses an apparent stepwise 1:2 Ni/B1 fit over 395-800 nm; labels are stoichiometric fitting components and do not assign exact halide/solvent constitution.",
-            "MS isotope-fit panel uses the major binned isotope envelope for the repeatable [NiBr2(B1)(DMAc)2H]+ assignment; weak higher-mass theoretical peaks are not displayed because the local observed window contains unrelated background/adduct peaks.",
+            "MS isotope-fit panel uses the major binned isotope envelope for the repeatable [NiBr2(B1)(DMA)2H]+ assignment; weak higher-mass theoretical peaks are not displayed because the local observed window contains unrelated background/adduct peaks.",
         ],
     }
     OUT_META.write_text(json.dumps(meta, indent=2), encoding="utf-8")

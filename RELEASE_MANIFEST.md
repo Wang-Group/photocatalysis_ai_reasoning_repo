@@ -13,7 +13,7 @@ This file summarizes the first curated release-copy pass.
 - non-PDF files from `UV-Visible titration experiments and equilibrium constants/` -> `data/uvvis_titration/`
 - `MS_raw_data_and_isotope_fits/MS_fit_results/` -> `data/ms_isotope_fits/MS_fit_results/`
 - selected processed/code files from `F_NMR_Data_analysis/` -> `data/f_nmr_processed/`
-- selected final assets from `publication_ready_figures/` -> `figures/final_publication_assets/`
+- Figures 1-7 in manuscript order -> `figures/final_publication_assets/`; Figure 5 contains the UV-Vis and mass spectra, and Figure 6 covers substrate-specific adaptation.
 - `figure5_redraw/` -> `figures/figure5_uv_ms_redraw/`
 - selected figure-regeneration folders -> `figures/regeneration/`
 

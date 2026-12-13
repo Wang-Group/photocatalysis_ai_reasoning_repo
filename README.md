@@ -26,7 +26,7 @@ For questions about the manuscript or repository, contact:
 - `data/uvvis_20260622_itx_licl_controls/` - raw/exported UV-Vis controls and photos for ITX/LiCl/B1 irradiation experiments supporting SI Figures S101-S103.
 - `data/ms_isotope_fits/` - processed ESI-MS isotope-fit outputs.
 - `data/f_nmr_processed/` - processed F-NMR output table and analysis code; raw spectra are excluded from Git.
-- `figures/final_publication_assets/` - selected final figure assets copied from the synchronized publication-figure snapshot.
+- `figures/final_publication_assets/` - Figures 1-7 in manuscript order, with PNGs for all seven figures and editable SVGs for Figures 3-7.
 - `figures/figure5_uv_ms_redraw/` - Figure 5 UV-Vis/MS redraw workflow, raw UV-Vis archive, derived plot data, and exported assets.
 - `figures/regeneration/` - figure-regeneration scripts and source data for selected figures.
 - `ai_discussion/` - HTML exports of the [GPT discussion](ai_discussion/GPT_discussion.html) and [Doubao discussion](ai_discussion/Doubao_photocatalysis_debromination_discussion.html).
@@ -97,7 +97,7 @@ Final exported Figure 5 assets and derived fit/plot-data files are included in:
 figures/figure5_uv_ms_redraw/
 ```
 
-The raw UV-Vis archive `UV.zip` is included in that folder. To regenerate the full Figure 5 redraw, run the generation scripts from `figures/figure5_uv_ms_redraw/`; alternatively, set the `UV_ZIP` environment variable to another raw archive path.
+Run `python figures/figure5_uv_ms_redraw/generate_figure5_publication.py` from the repository root to regenerate the UV-Vis and mass spectra, including the 650-800 nm inset in panel E. The script uses the supplied `UV.zip` by default. To use another archive, set `UV_ZIP` to its path. The exports are written to the redraw folder.
 
 ## Release Notes
 
