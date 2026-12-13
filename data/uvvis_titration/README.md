@@ -28,7 +28,11 @@ The script uses paths relative to this folder and writes the generated report, C
 
 ## Interpretation Notes
 
-The primary model fits the full spectra using a stepwise binding scheme:
+**Model shown in Figure 5C.** We selected the apparent 1:2 Ni:B1 model for parsimony: it is the simplest of the models tested that represents stepwise binding of two B1 ligands and the predominance of the bis-B1 component at high B1 loading. In the [Figure 5C fit](../../figures/figure5_uv_ms_redraw/stepwise_1to2_uvvis_fit_summary_395_800.json), the fitted bis-B1 fraction is 92.98% at 36 equivalents of B1 relative to Ni. The two-ligand limit is a model assumption, not an experimentally established coordination limit.
+
+**Comparison across models.** Over the same 395-800 nm window, the [1:3 fit](uvvis_ni_li_thiq_model_comparison.csv) has a lower RMSE (0.00573 vs 0.00953) and a lower Bayesian information criterion (BIC; -44,516.3 vs -42,248.5) than the 1:2 fit. At 36 equivalents, it assigns 71.03% to bis-B1 and 25.58% to tris-B1. Thus, the fitted fractions depend on the model, while the bis-B1 component predominates in both.
+
+The [analysis report](uvvis_ni_li_thiq_report.md) uses the best-fitting 1:3 model with the following stepwise binding scheme:
 
 ```text
 H + G <=> HG
@@ -38,7 +42,7 @@ HG2 + G <=> HG3
 
 Here `H` is the initial Ni/LiCl-containing species and `G` is free THIQ/B1. The fitted labels `HG`, `HG2`, and `HG3` are stoichiometric components, not definitive structural assignments of exact halide or solvent coordination.
 
-The main values used in the manuscript/SI discussion are:
+The fitted values for the 1:3 model are:
 
 - `K1 = 2.88e3 M^-1`
 - `K2 = 24.84 M^-1`

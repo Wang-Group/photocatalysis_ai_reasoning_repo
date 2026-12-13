@@ -54,6 +54,8 @@ python analyze_ni_li_thiq_uvvis.py
 
 This regenerates the UV-Vis fitting report, model-comparison tables, species distribution table, fitted component spectra, and summary figure.
 
+**Figure 5C.** For parsimony (Occam's razor), we used an apparent 1:2 Ni:B1 model to illustrate the rise of the bis-B1 component. Both the 1:2 and 1:3 fits place this component in the majority at 36 equivalents of B1. The 93% value in Figure 5C is specific to the 1:2 model. The [full comparison](data/uvvis_titration/README.md#interpretation-notes) shows why the 1:3 model fits the spectra better.
+
 ### F-NMR Processing
 
 The processed output `data/f_nmr_processed/result.xlsx` is included. The full raw spectra dataset is not included in this Git repo because it is large; see `DATA_AVAILABILITY.md`.
